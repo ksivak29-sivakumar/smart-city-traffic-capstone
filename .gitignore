@@ -1,8 +1,14 @@
+# Python environments & caches
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+env/
+
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# OS & Editor files
 .DS_Store
 Thumbs.db
 .vscode/
