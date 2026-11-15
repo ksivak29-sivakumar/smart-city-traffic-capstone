@@ -1,2 +1,2 @@
-# smart-city-traffic-capstone
+# Smart City Mobility Analytics Capstone
 smart-city-traffic-capstone
