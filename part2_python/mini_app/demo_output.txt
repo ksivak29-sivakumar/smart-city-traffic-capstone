@@ -1,0 +1,38 @@
+$ python -m mini_app.traffic_cli at --datetime 2017-05-10 17:00
+2026-11-28 12:03:02 | INFO     | __main__ | Command invoked: at | arguments: {'datetime': '2017-05-10 17:00'}
+Wednesday 2017-05-10 17:00
+  Traffic volume : 6,184 vehicles/h (Severe)
+  Weather        : Clouds (scattered clouds)
+  Temperature    : 17.6 C
+  Rain / snow    : 0.0 mm / 0.0 mm      Cloud cover: 40%
+  Public holiday : no
+
+$ python -m mini_app.traffic_cli peak --top 3 --day-type weekday
+2026-11-28 12:03:03 | INFO     | __main__ | Command invoked: peak | arguments: {'top': 3, 'day_type': 'weekday'}
+Top 3 highest-traffic hours (weekday):
+  1. 16:00-16:59  avg 6,241 vehicles/h  (n=1,220)
+  2. 07:00-07:59  avg 6,061 vehicles/h  (n=1,188)
+  3. 17:00-17:59  avg 5,823 vehicles/h  (n=1,184)
+
+$ python -m mini_app.traffic_cli compare
+2026-11-28 12:03:03 | INFO     | __main__ | Command invoked: compare | arguments: {}
+Weekday vs weekend traffic (vehicles/h)
+  Weekday: mean 3,557 | median 4,159 | max 7,280 | congested hours 20.9%
+  Weekend: mean 2,624 | median 2,771 | max 6,645 | congested hours 0.4%
+  Weekend traffic is 26% lower on average.
+
+$ python -m mini_app.traffic_cli recommend --day-type weekday --window 1 --earliest 6 --latest 20
+2026-11-28 12:03:04 | INFO     | __main__ | Command invoked: recommend | arguments: {'day_type': 'weekday', 'window': 1, 'earliest': 6, 'latest': 20}
+For a weekday journey, consider travelling between 19:00 and 20:00, when historical traffic averages 3,332 vehicles/h (searched 06:00-20:00). Avoid 16:00-17:00, which averages 6,241 vehicles/h (1.9x busier). Based on 28,979 historical hours.
+
+$ python -m mini_app.traffic_cli weather --condition Fog
+2026-11-28 12:03:04 | INFO     | __main__ | Command invoked: weather | arguments: {'condition': 'Fog'}
+Fog: 627 hours recorded
+  Avg traffic 2,642 vehicles/h (all hours: 3,291)
+  Congested (>5,500) in 19.9% of those hours
+  Avg temperature 8.2 C | avg rain 0.00 mm/h | avg cloud cover 39%
+
+$ python -m mini_app.traffic_cli at --datetime 10/05/2017
+2026-11-28 12:03:04 | INFO     | __main__ | Command invoked: at | arguments: {'datetime': '10/05/2017'}
+2026-11-28 12:03:04 | ERROR    | __main__ | Invalid input: Malformed date/time '10/05/2017'. Use 'YYYY-MM-DD HH:MM', e.g. '2017-05-10 17:00'.
+
