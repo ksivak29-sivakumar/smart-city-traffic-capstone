@@ -1,0 +1,99 @@
+{
+  "descriptive_raw": {
+    "n": 48204,
+    "mean": 3259.8183553232097,
+    "median": 3380.0,
+    "std_sample": 1986.8606704463589,
+    "variance_sample": 3947615.3237665547,
+    "min": 0.0,
+    "max": 7280.0,
+    "range": 7280.0,
+    "q1": 1193.0,
+    "q3": 4933.0,
+    "iqr": 3740.0,
+    "skewness": -0.08937857006592764,
+    "cv_pct": 60.950042421899376
+  },
+  "descriptive_dedup": {
+    "n": 40575,
+    "mean": 3290.650474430068,
+    "median": 3427.0,
+    "std_sample": 1984.7729092722152,
+    "variance_sample": 3939323.501380893,
+    "min": 0.0,
+    "max": 7280.0,
+    "range": 7280.0,
+    "q1": 1248.5,
+    "q3": 4952.0,
+    "iqr": 3703.5,
+    "skewness": -0.10735763052564583,
+    "cv_pct": 60.31551891320128
+  },
+  "correlation_raw": {
+    "n": 48204,
+    "pearson_r": 0.1302987981711266,
+    "p_value": 1.636465145897604e-181,
+    "r_squared": 0.016977776804839986,
+    "spearman_rho": 0.13287367834492628
+  },
+  "correlation_temp>0K": {
+    "n": 48194,
+    "pearson_r": 0.13229131507313133,
+    "p_value": 4.711844607327639e-187,
+    "r_squared": 0.017500992043778505,
+    "spearman_rho": 0.13258882504747385
+  },
+  "probability_raw": {
+    "n": 48204,
+    "P(congestion)": 0.1472906812712638,
+    "P(clear)": 0.277798522944154,
+    "P(congestion AND clear)": 0.03657372832130114,
+    "P(clear | congestion)": 0.2483098591549296,
+    "P(clear | not congestion)": 0.28289217594394706,
+    "P(high temp)": 0.24379719525350593,
+    "P(high temp | congestion)": 0.26295774647887327,
+    "P(congestion)*P(clear)": 0.04091713370059525,
+    "independence_gap": -0.004343405379294112,
+    "odds_ratio_clear_vs_cloudy": 0.7353882125733118,
+    "odds_ratio_95ci": [
+      0.6887281366720795,
+      0.7852094235686158
+    ],
+    "chi2_congestion_vs_clear": 36.08936352614674,
+    "chi2_p_value": 1.8847279485583732e-09
+  },
+  "probability_dedup": {
+    "n": 40575,
+    "P(congestion)": 0.1505113986444855,
+    "P(clear)": 0.32941466420209486,
+    "P(congestion AND clear)": 0.04342575477510782,
+    "P(clear | congestion)": 0.2885213689209104,
+    "P(clear | not congestion)": 0.336660090518742,
+    "P(high temp)": 0.25944547134935303,
+    "P(high temp | congestion)": 0.2782053381365646,
+    "P(congestion)*P(clear)": 0.04958066184306083,
+    "independence_gap": -0.0061549070679530055,
+    "odds_ratio_clear_vs_cloudy": 0.7358016183321614,
+    "odds_ratio_95ci": [
+      0.6890855615813535,
+      0.7856847563280565
+    ],
+    "chi2_congestion_vs_clear": 54.422388808794366,
+    "chi2_p_value": 1.6170994008466854e-13
+  },
+  "mantel_haenszel_or_by_hour": 1.0058731142596755,
+  "clear_share_midnight_vs_rush": {
+    "00:00": 0.3554246440844379,
+    "17:00": 0.2240041386445939
+  },
+  "peak_hours": {
+    "16": 5664.0,
+    "17": 5310.0,
+    "15": 5241.0
+  },
+  "quietest_hours": {
+    "3": 371.0,
+    "2": 388.0,
+    "1": 516.0
+  }
+}
