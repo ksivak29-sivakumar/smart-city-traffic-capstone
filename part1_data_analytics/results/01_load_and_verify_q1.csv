@@ -1,0 +1,10 @@
+cid,name,type,notnull,dflt_value,pk
+0,holiday,TEXT,0,,0
+1,temp,REAL,0,,0
+2,rain_1h,REAL,0,,0
+3,snow_1h,REAL,0,,0
+4,clouds_all,INTEGER,0,,0
+5,weather_main,TEXT,0,,0
+6,weather_description,TEXT,0,,0
+7,date_time,TEXT,0,,0
+8,traffic_volume,INTEGER,0,,0
