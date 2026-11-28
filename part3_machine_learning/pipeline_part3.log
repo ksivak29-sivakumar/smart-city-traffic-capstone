@@ -1,29 +1,29 @@
-2026-11-28 12:04:00 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:04:00 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:04:00 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
-2026-11-28 12:04:00 | INFO     | __main__ | Model matrix: 28 features | train (34040, 28) | test (6533, 28)
-2026-11-28 12:04:00 | INFO     | src.tracking | Experiment tracking backend: file (mlruns)
-2026-11-28 12:04:00 | INFO     | __main__ | [regression] seasonal-naive baseline (mean by hour x weekday) MAE=264.9 R2=0.944
-2026-11-28 12:04:00 | INFO     | src.tracking | Tracked run 'linear_regression-v1' in experiment 'traffic-volume-regression' (run_id=8086e356)
-2026-11-28 12:04:00 | INFO     | __main__ | [regression] linear_regression                  MAE=594.0 R2=0.852 (train MAE 612.4) in 0.0s
-2026-11-28 12:04:05 | INFO     | src.tracking | Tracked run 'random_forest_regressor-v2' in experiment 'traffic-volume-regression' (run_id=1b11afef)
-2026-11-28 12:04:05 | INFO     | __main__ | [regression] random_forest_regressor            MAE=221.3 R2=0.964 (train MAE 183.9) in 3.9s
-2026-11-28 12:04:06 | INFO     | src.tracking | Tracked run 'hist_gradient_boosting_regressor-v3' in experiment 'traffic-volume-regression' (run_id=796ba4ab)
-2026-11-28 12:04:06 | INFO     | __main__ | [regression] hist_gradient_boosting_regressor   MAE=219.9 R2=0.965 (train MAE 211.3) in 1.0s
-2026-11-28 12:04:06 | WARNING  | __main__ | Classification target is a PROXY label (high congestion AND severe/low-visibility weather), not real accidents. Test prevalence 9.09%
-2026-11-28 12:04:06 | INFO     | __main__ | [classification] majority-class baseline accuracy would be 0.909
-2026-11-28 12:04:06 | INFO     | src.tracking | Tracked run 'logistic_regression-v1' in experiment 'high-risk-proxy-classification' (run_id=cd708998)
-2026-11-28 12:04:06 | INFO     | __main__ | [classification] logistic_regression                  acc=0.976 prec=0.793 rec=0.998 F1=0.884 AUC=0.996 in 0.1s
-2026-11-28 12:04:07 | INFO     | src.tracking | Tracked run 'random_forest_classifier-v2' in experiment 'high-risk-proxy-classification' (run_id=3f192b93)
-2026-11-28 12:04:07 | INFO     | __main__ | [classification] random_forest_classifier             acc=0.984 prec=0.860 rec=0.990 F1=0.920 AUC=0.997 in 0.6s
-2026-11-28 12:04:07 | INFO     | src.tracking | Tracked run 'hist_gradient_boosting_classifier-v3' in experiment 'high-risk-proxy-classification' (run_id=95e41626)
-2026-11-28 12:04:07 | INFO     | __main__ | [classification] hist_gradient_boosting_classifier    acc=0.985 prec=0.867 rec=0.990 F1=0.925 AUC=0.998 in 0.6s
-2026-11-28 12:04:07 | INFO     | __main__ | Saved 6 model versions to models/ and registry.json; metrics table -> results/supervised_metrics.csv
-2026-11-28 12:04:48 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:04:48 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:04:56 | INFO     | __main__ | Silhouette by k: {2: 0.302, 3: 0.33, 4: 0.325, 5: 0.326, 6: 0.341, 7: 0.359, 8: 0.371, 9: 0.386, 10: 0.397}
-2026-11-28 12:04:56 | INFO     | __main__ | Using k=8 (silhouette 0.371; curve has no clear peak, max 0.397 at k=10) - chosen for interpretability
-2026-11-28 12:04:56 | INFO     | __main__ | K-means profiles:
+2026-11-28 12:09:25 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 12:09:25 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 12:09:25 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
+2026-11-28 12:09:25 | INFO     | __main__ | Model matrix: 28 features | train (34040, 28) | test (6533, 28)
+2026-11-28 12:09:25 | INFO     | src.tracking | Experiment tracking backend: file (mlruns)
+2026-11-28 12:09:25 | INFO     | __main__ | [regression] seasonal-naive baseline (mean by hour x weekday) MAE=264.9 R2=0.944
+2026-11-28 12:09:25 | INFO     | src.tracking | Tracked run 'linear_regression-v1' in experiment 'traffic-volume-regression' (run_id=37666656)
+2026-11-28 12:09:25 | INFO     | __main__ | [regression] linear_regression                  MAE=594.0 R2=0.852 (train MAE 612.4) in 0.0s
+2026-11-28 12:09:30 | INFO     | src.tracking | Tracked run 'random_forest_regressor-v2' in experiment 'traffic-volume-regression' (run_id=a580b5cf)
+2026-11-28 12:09:30 | INFO     | __main__ | [regression] random_forest_regressor            MAE=221.3 R2=0.964 (train MAE 183.9) in 4.1s
+2026-11-28 12:09:31 | INFO     | src.tracking | Tracked run 'hist_gradient_boosting_regressor-v3' in experiment 'traffic-volume-regression' (run_id=71d74f44)
+2026-11-28 12:09:31 | INFO     | __main__ | [regression] hist_gradient_boosting_regressor   MAE=219.9 R2=0.965 (train MAE 211.3) in 1.0s
+2026-11-28 12:09:31 | WARNING  | __main__ | Classification target is a PROXY label (high congestion AND severe/low-visibility weather), not real accidents. Test prevalence 9.09%
+2026-11-28 12:09:31 | INFO     | __main__ | [classification] majority-class baseline accuracy would be 0.909
+2026-11-28 12:09:31 | INFO     | src.tracking | Tracked run 'logistic_regression-v1' in experiment 'high-risk-proxy-classification' (run_id=73a9cf52)
+2026-11-28 12:09:31 | INFO     | __main__ | [classification] logistic_regression                  acc=0.976 prec=0.793 rec=0.998 F1=0.884 AUC=0.996 in 0.1s
+2026-11-28 12:09:32 | INFO     | src.tracking | Tracked run 'random_forest_classifier-v2' in experiment 'high-risk-proxy-classification' (run_id=27331fa7)
+2026-11-28 12:09:32 | INFO     | __main__ | [classification] random_forest_classifier             acc=0.984 prec=0.860 rec=0.990 F1=0.920 AUC=0.997 in 0.6s
+2026-11-28 12:09:33 | INFO     | src.tracking | Tracked run 'hist_gradient_boosting_classifier-v3' in experiment 'high-risk-proxy-classification' (run_id=04c64c4b)
+2026-11-28 12:09:33 | INFO     | __main__ | [classification] hist_gradient_boosting_classifier    acc=0.985 prec=0.867 rec=0.990 F1=0.925 AUC=0.998 in 0.6s
+2026-11-28 12:09:33 | INFO     | __main__ | Saved 6 model versions to models/ and registry.json; metrics table -> results/supervised_metrics.csv
+2026-11-28 12:09:34 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 12:09:34 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 12:09:42 | INFO     | __main__ | Silhouette by k: {2: 0.302, 3: 0.33, 4: 0.325, 5: 0.326, 6: 0.341, 7: 0.359, 8: 0.371, 9: 0.386, 10: 0.397}
+2026-11-28 12:09:42 | INFO     | __main__ | Using k=8 (silhouette 0.371; curve has no clear peak, max 0.397 at k=10) - chosen for interpretability
+2026-11-28 12:09:43 | INFO     | __main__ | K-means profiles:
          hours  mean_hour  weekend_share  mean_volume  mean_weather_severity top_weather  share_pct hour_p10_to_p90
 cluster                                                                                                            
 0         3893      11.93           0.14      4940.90                   4.56        Rain       9.60            7-17
@@ -34,18 +34,18 @@ cluster
 5         5638      15.47           0.00      5439.49                   0.73      Clouds      13.90           13-18
 6         3853      10.87           0.24      1526.26                   4.63        Rain       9.50            1-22
 7         5358      15.09           1.00      3939.53                   0.97      Clouds      13.21           10-20
-2026-11-28 12:04:57 | INFO     | __main__ | Saved figure: figures/kmeans_clusters.png
-2026-11-28 12:04:57 | INFO     | __main__ | Apriori found 633 frequent itemsets (min_support=0.010)
-2026-11-28 12:04:57 | INFO     | __main__ | Generated 129 rules with confidence >= 0.50
-2026-11-28 12:04:57 | INFO     | __main__ | Pruned 110 redundant rules -> 19 rules kept
-2026-11-28 12:04:57 | INFO     | __main__ | Weather-only lift table (values near 1.0 = weather alone is uninformative):
+2026-11-28 12:09:43 | INFO     | __main__ | Saved figure: figures/kmeans_clusters.png
+2026-11-28 12:09:43 | INFO     | __main__ | Apriori found 633 frequent itemsets (min_support=0.010)
+2026-11-28 12:09:43 | INFO     | __main__ | Generated 129 rules with confidence >= 0.50
+2026-11-28 12:09:43 | INFO     | __main__ | Pruned 110 redundant rules -> 19 rules kept
+2026-11-28 12:09:43 | INFO     | __main__ | Weather-only lift table (values near 1.0 = weather alone is uninformative):
 congestion      n_hours    Low  Medium   High  Severe
 weather                                              
 clear             13364  1.162   1.068  0.892   0.877
 cloudy            15123  0.749   0.952  1.154   1.146
 low_visibility     3417  1.414   0.912  0.643   1.031
 precipitation      8669  1.025   1.013  1.039   0.922
-2026-11-28 12:04:57 | INFO     | __main__ | Top rules by lift:
+2026-11-28 12:09:43 | INFO     | __main__ | Top rules by lift:
                                                                      if               then  support  confidence   lift
 1            day=weekday AND season=spring AND time=morning_peak(06-09)  congestion=Severe    0.027       0.900  3.601
 3            day=weekday AND season=autumn AND time=morning_peak(06-09)  congestion=Severe    0.024       0.883  3.534
@@ -55,14 +55,14 @@ precipitation      8669  1.025   1.013  1.039   0.922
 11                           day=weekday AND time=afternoon_peak(15-18)  congestion=Severe    0.085       0.722  2.889
 12                                                    time=night(22-05)     congestion=Low    0.236       0.701  2.802
 13                  time=morning_peak(06-09) AND weather=low_visibility  congestion=Severe    0.015       0.645  2.581
-2026-11-28 12:04:58 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:04:58 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:04:58 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
-2026-11-28 12:04:58 | INFO     | src.tracking | Experiment tracking backend: file (mlruns)
-2026-11-28 12:05:09 | INFO     | src.tracking | Tracked run 'mlp_64_32-v4' in experiment 'neural-network-demand' (run_id=cb918810)
-2026-11-28 12:05:09 | INFO     | __main__ | [neural net] MAE=269.9 R2=0.953 (train MAE 281.6) epochs=209 in 10.5s
-2026-11-28 12:05:09 | INFO     | src.explain | Shapley additivity verified: max |f(x) - (base + sum phi)| = 2.16e-12
-2026-11-28 12:05:09 | INFO     | __main__ | Neural network (MLP) - mean |Shapley| by feature group (vehicles/h):
+2026-11-28 12:09:45 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 12:09:45 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 12:09:45 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
+2026-11-28 12:09:45 | INFO     | src.tracking | Experiment tracking backend: file (mlruns)
+2026-11-28 12:09:55 | INFO     | src.tracking | Tracked run 'mlp_64_32-v4' in experiment 'neural-network-demand' (run_id=5b3c9be4)
+2026-11-28 12:09:55 | INFO     | __main__ | [neural net] MAE=269.9 R2=0.953 (train MAE 281.6) epochs=209 in 9.8s
+2026-11-28 12:09:55 | INFO     | src.explain | Shapley additivity verified: max |f(x) - (base + sum phi)| = 2.16e-12
+2026-11-28 12:09:55 | INFO     | __main__ | Neural network (MLP) - mean |Shapley| by feature group (vehicles/h):
 Hour of day       1621.0
 Day of week        283.0
 Weather type        85.0
@@ -71,8 +71,8 @@ Month / season      72.0
 Rain / snow         66.0
 Holiday             55.0
 Cloud cover         42.0
-2026-11-28 12:05:11 | INFO     | src.explain | Shapley additivity verified: max |f(x) - (base + sum phi)| = 2.73e-12
-2026-11-28 12:05:11 | INFO     | __main__ | Gradient boosting - mean |Shapley| by feature group (vehicles/h):
+2026-11-28 12:09:56 | INFO     | src.explain | Shapley additivity verified: max |f(x) - (base + sum phi)| = 2.73e-12
+2026-11-28 12:09:56 | INFO     | __main__ | Gradient boosting - mean |Shapley| by feature group (vehicles/h):
 Hour of day       1672.0
 Day of week        194.0
 Month / season      75.0
@@ -81,71 +81,68 @@ Holiday             48.0
 Weather type        23.0
 Cloud cover         21.0
 Rain / snow         12.0
-2026-11-28 12:05:11 | INFO     | __main__ | Saved figure: figures/explainability_shapley.png
-2026-11-28 12:05:11 | INFO     | __main__ | Explained sample: 400 instances (27 weekend nights)
-2026-11-28 12:05:11 | INFO     | __main__ | Saved figure: figures/explainability_weekend_nights.png
-2026-11-28 12:05:57 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:05:57 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:05:58 | INFO     | __main__ | Recommendation {'day_type': 'weekday'} -> 21:00-22:00
-2026-11-28 12:05:58 | INFO     | __main__ | Recommendation {'day_type': 'weekday', 'window': 2} -> 20:00-22:00
-2026-11-28 12:05:58 | INFO     | __main__ | Recommendation {'day_type': 'weekday', 'weather': 'Rain'} -> 21:00-22:00
-2026-11-28 12:05:58 | INFO     | __main__ | Recommendation {'day_type': 'weekday', 'weather': 'Snow', 'window': 2} -> 20:00-22:00
-2026-11-28 12:05:58 | INFO     | __main__ | Recommendation {'day_type': 'weekend'} -> 06:00-07:00
-2026-11-28 12:05:58 | WARNING  | __main__ | Only 188 historical hours for Fog on a weekend - falling back to all-weather profile
-2026-11-28 12:05:58 | INFO     | __main__ | Recommendation {'day_type': 'weekend', 'weather': 'Fog', 'earliest': 8, 'latest': 20} -> 08:00-09:00
-2026-11-28 12:05:58 | INFO     | __main__ | Recommendation {'day_type': 'weekday', 'earliest': 6, 'latest': 10} -> 09:00-10:00
-2026-11-28 12:05:58 | INFO     | __main__ | Wrote results/recommendation_examples.md
-2026-11-28 12:05:59 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:05:59 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:05:59 | INFO     | __main__ | Recommendation produced for {'day_type': 'weekday', 'weather': 'Rain', 'window': 1, 'earliest': 6, 'latest': 22, 'examples': False}
-2026-11-28 12:05:59 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:05:59 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:06:00 | ERROR    | __main__ | Invalid input: unknown weather 'Hail'; choose from ['Clear', 'Clouds', 'Drizzle', 'Fog', 'Haze', 'Mist', 'Rain', 'Smoke', 'Snow', 'Squall', 'Thunderstorm']
-2026-11-28 12:06:01 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:06:01 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:06:01 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
-2026-11-28 12:06:01 | INFO     | __main__ | Reference MAE (2018 hold-out) = 219.9; thresholds: warn 274.8, alert 329.8
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-01 (real): ALERT / Requires investigation - MAE 304 > 1.25 x reference 220; PSI(temp_c)=4.20 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-02 (real): ALERT / Requires investigation - PSI(temp_c)=4.37 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-03 (real): ALERT / Requires investigation - PSI(temp_c)=3.76 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-04 (real): ALERT / Requires investigation - MAE 305 > 1.25 x reference 220; PSI(temp_c)=0.88 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-05 (real): ALERT / Requires investigation - PSI(temp_c)=3.08 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-06 (real): ALERT / Requires investigation - PSI(temp_c)=4.30 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-07 (real): ALERT / Requires investigation - PSI(temp_c)=4.31 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-08 (real): ALERT / Requires investigation - PSI(temp_c)=4.14 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring 2018-09 (real): ALERT / Requires investigation - PSI(temp_c)=2.49 > 0.25
-2026-11-28 12:06:01 | WARNING  | __main__ | Monitoring SIMULATED incident (temp sensor fault + counter outage): ALERT / Requires investigation - MAE 1320 > 1.5 x reference 220; PSI(temp_c)=1.49 > 0.25
-2026-11-28 12:06:01 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation
-2026-11-28 12:06:10 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:06:10 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:06:10 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
-2026-11-28 12:06:10 | INFO     | __main__ | Reference MAE (2018 hold-out) = 219.9; thresholds: warn 274.8, alert 329.8
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-01 (real): ALERT / Requires investigation - MAE 304 > 1.25 x reference 220; PSI(clouds_all)=1.33 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-02 (real): ALERT / Requires investigation - PSI(clouds_all)=0.49 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-03 (real): ALERT / Requires investigation - PSI(temp_c)=0.53 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-04 (real): ALERT / Requires investigation - MAE 305 > 1.25 x reference 220; PSI(rain_log1p)=0.70 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-05 (real): ALERT / Requires investigation - PSI(temp_c)=0.54 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-06 (real): ALERT / Requires investigation - PSI(clouds_all)=1.86 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-07 (real): ALERT / Requires investigation - PSI(clouds_all)=0.63 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-08 (real): ALERT / Requires investigation - PSI(clouds_all)=1.31 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring 2018-09 (real): ALERT / Requires investigation - PSI(rain_log1p)=0.65 > 0.25
-2026-11-28 12:06:10 | WARNING  | __main__ | Monitoring SIMULATED incident (temp sensor fault + counter outage): ALERT / Requires investigation - MAE 1320 > 1.5 x reference 220; PSI(temp_c)=1.49 > 0.25
-2026-11-28 12:06:10 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation
-2026-11-28 12:06:40 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
-2026-11-28 12:06:40 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
-2026-11-28 12:06:40 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
-2026-11-28 12:06:40 | INFO     | __main__ | Reference MAE (2018 hold-out) = 219.9; thresholds: warn 274.8, alert 329.8
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-01 (real): ALERT / Requires investigation - error drift: MAE 304 = 1.38 x reference 220; feature drift: PSI(clouds_all)=1.33
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-02 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.49
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-03 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.53
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-04 (real): ALERT / Requires investigation - error drift: MAE 305 = 1.39 x reference 220; feature drift: PSI(rain_log1p)=0.70
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-05 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.54
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-06 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.86
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-07 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.63
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-08 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.31
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring 2018-09 (real): ALERT / Requires investigation - feature drift: PSI(rain_log1p)=0.65
-2026-11-28 12:06:40 | WARNING  | __main__ | Monitoring SIMULATED incident (temp sensor fault + counter outage): ALERT / Requires investigation - error drift: MAE 1320 = 6.00 x reference 220; feature drift: PSI(temp_c)=1.49
-2026-11-28 12:06:40 | INFO     | __main__ | Monitoring CONTROL (random training-period hours, no drift expected): PASS / Normal (MAE 218, max PSI 0.063 on rain_log1p)
-2026-11-28 12:06:40 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation
-2026-11-28 12:07:11 | INFO     | __main__ | Summarised 7 tracked runs across 3 experiments -> results/experiment_runs.csv
-2026-11-28 12:07:11 | INFO     | __main__ | Wrote results/model_versions.md
+2026-11-28 12:09:57 | INFO     | __main__ | Saved figure: figures/explainability_shapley.png
+2026-11-28 12:09:57 | INFO     | __main__ | Explained sample: 400 instances (27 weekend nights)
+2026-11-28 12:09:57 | INFO     | __main__ | Saved figure: figures/explainability_weekend_nights.png
+2026-11-28 12:09:58 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 12:09:58 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 12:09:58 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
+2026-11-28 12:09:58 | INFO     | __main__ | Error by group:
+         group  n_hours   mae  mean_signed_error  mape_pct  n_proxy_high_risk  risk_recall  risk_precision
+ AM peak 06-09     1087 253.8               21.5       7.9                250        0.996           0.961
+Midday/evening     2184 234.6               25.1       7.4                209        0.981           0.827
+   Night 22-05     2170 141.9                3.8      14.9                  1          NaN           0.125
+ PM peak 15-18     1092 311.5               16.0       8.2                134        0.993           0.816
+       weekday     4671 197.8               19.9       8.5                498        0.992           0.920
+       weekend     1862 275.2                5.9      14.3                 96        0.979           0.667
+         clear     2328 189.0               -5.8       9.7                  0          NaN             NaN
+        cloudy     1996 211.0              -16.0       6.8                  0          NaN             NaN
+low visibility      605 149.0              -20.2       8.0                253        0.992           0.980
+ precipitation     1604 302.5              100.8      15.8                341        0.988           0.799
+       2018-01      742 303.6               24.3      14.4                 91        1.000           0.827
+       2018-02      672 246.0              -14.8      10.1                 92        0.989           0.820
+2026-11-28 12:09:58 | WARNING  | __main__ | Coverage varies from 41% to 100% of hours per year; proxy high-risk labels are 3134 total
+2026-11-28 12:09:58 | INFO     | __main__ | Proxy high-risk share by weather:
+              high_risk_hours  hours  share_flagged
+weather_main                                       
+Clear                       0  13364          0.000
+Clouds                      0  15123          0.000
+Drizzle                     0    360          0.000
+Fog                       209    627          0.333
+Haze                      393    664          0.592
+Mist                      823   2111          0.390
+Rain                        0   4512          0.000
+Smoke                       5     15          0.333
+Snow                     1268   2786          0.455
+Squall                      0      1          0.000
+Thunderstorm              436   1010          0.432
+Peak hours for proxy label: {7: 0.185, 6: 0.181, 8: 0.17, 9: 0.163}
+2026-11-28 12:09:59 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 12:09:59 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 12:09:59 | INFO     | __main__ | Recommendation {'day_type': 'weekday'} -> 21:00-22:00
+2026-11-28 12:09:59 | INFO     | __main__ | Recommendation {'day_type': 'weekday', 'window': 2} -> 20:00-22:00
+2026-11-28 12:09:59 | INFO     | __main__ | Recommendation {'day_type': 'weekday', 'weather': 'Rain'} -> 21:00-22:00
+2026-11-28 12:09:59 | INFO     | __main__ | Recommendation {'day_type': 'weekday', 'weather': 'Snow', 'window': 2} -> 20:00-22:00
+2026-11-28 12:09:59 | INFO     | __main__ | Recommendation {'day_type': 'weekend'} -> 06:00-07:00
+2026-11-28 12:09:59 | WARNING  | __main__ | Only 188 historical hours for Fog on a weekend - falling back to all-weather profile
+2026-11-28 12:09:59 | INFO     | __main__ | Recommendation {'day_type': 'weekend', 'weather': 'Fog', 'earliest': 8, 'latest': 20} -> 08:00-09:00
+2026-11-28 12:09:59 | INFO     | __main__ | Recommendation {'day_type': 'weekday', 'earliest': 6, 'latest': 10} -> 09:00-10:00
+2026-11-28 12:09:59 | INFO     | __main__ | Wrote results/recommendation_examples.md
+2026-11-28 12:10:00 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 12:10:00 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 12:10:00 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
+2026-11-28 12:10:01 | INFO     | __main__ | Reference MAE (2018 hold-out) = 219.9; thresholds: warn 274.8, alert 329.8
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-01 (real): ALERT / Requires investigation - error drift: MAE 304 = 1.38 x reference 220; feature drift: PSI(clouds_all)=1.33
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-02 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.49
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-03 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.53
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-04 (real): ALERT / Requires investigation - error drift: MAE 305 = 1.39 x reference 220; feature drift: PSI(rain_log1p)=0.70
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-05 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.54
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-06 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.86
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-07 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.63
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-08 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.31
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring 2018-09 (real): ALERT / Requires investigation - feature drift: PSI(rain_log1p)=0.65
+2026-11-28 12:10:01 | WARNING  | __main__ | Monitoring SIMULATED incident (temp sensor fault + counter outage): ALERT / Requires investigation - error drift: MAE 1320 = 6.00 x reference 220; feature drift: PSI(temp_c)=1.49
+2026-11-28 12:10:01 | INFO     | __main__ | Monitoring CONTROL (random training-period hours, no drift expected): PASS / Normal (MAE 218, max PSI 0.063 on rain_log1p)
+2026-11-28 12:10:01 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation
+2026-11-28 12:10:01 | INFO     | __main__ | Summarised 7 tracked runs across 3 experiments -> results/experiment_runs.csv
+2026-11-28 12:10:01 | INFO     | __main__ | Wrote results/model_versions.md
