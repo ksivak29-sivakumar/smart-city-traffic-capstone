@@ -150,7 +150,7 @@ def main(argv=None) -> int:
     except UserInputError as exc:
         logger.error("Invalid input: %s", exc)                  # clear ERROR, no raw traceback
         return 2
-    print(result)                                              # answer for the end user - the only print() in the project
+    print(result)                                              # answer for the end user (CLI output, not status reporting)
     return 0
 
 

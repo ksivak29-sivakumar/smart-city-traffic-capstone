@@ -5,3 +5,5 @@ __pycache__/
 .DS_Store
 .env
 *.key
+part3_machine_learning/deployment/api.log
+part2_python/mini_app/app.log
