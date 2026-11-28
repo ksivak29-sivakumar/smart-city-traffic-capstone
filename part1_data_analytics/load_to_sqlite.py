@@ -11,7 +11,7 @@ import pandas as pd
 logger = logging.getLogger(__name__)
 ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data" / "raw" / "Metro_Interstate_Traffic_Volume.csv"
-DB_PATH = Path(__file__).resolve().parent / "database" / "traffic.db"
+DB_PATH = Path(__file__).resolve().parent / "database" / "traffic.sqlite"
 EXPECTED_COLUMNS = ["holiday", "temp", "rain_1h", "snow_1h", "clouds_all", "weather_main", "weather_description", "date_time", "traffic_volume"]
 
 

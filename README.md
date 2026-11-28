@@ -15,7 +15,7 @@ smart-city-traffic-capstone/
 │   ├── load_to_sqlite.py              Task 1.1  CSV -> SQLite + verification
 │   ├── run_sql_analysis.py            runs every sql/*.sql file, saves results/*.csv
 │   ├── sql/                           01_load_and_verify, 02_annual_trends, 03_holiday_temperature, 04_descriptive_stats, 05_probability
-│   ├── database/traffic.db            SQLite database
+│   ├── database/traffic.sqlite            SQLite database
 │   ├── stats_probability.py           Tasks 2-3 in Python (+ chi-square, odds-ratio CI, hour-stratified odds ratio)
 │   ├── powerbi_prep_and_answers.py    Task 4 data prep, verified answers, layout preview
 │   ├── powerbi/                       power_query_transform.m, dax_measures.dax, dashboard_build_guide.md, prepared CSVs, preview PNG

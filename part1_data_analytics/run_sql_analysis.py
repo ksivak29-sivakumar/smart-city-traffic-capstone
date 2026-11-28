@@ -11,7 +11,7 @@ import pandas as pd
 
 logger = logging.getLogger(__name__)
 HERE = Path(__file__).resolve().parent
-DB_PATH, SQL_DIR, OUT_DIR = HERE / "database" / "traffic.db", HERE / "sql", HERE / "results"
+DB_PATH, SQL_DIR, OUT_DIR = HERE / "database" / "traffic.sqlite", HERE / "sql", HERE / "results"
 
 
 def split_statements(text: str):

@@ -2,7 +2,7 @@
 
 | Task | Where |
 |---|---|
-| 1.1 Load into SQLite and verify | `load_to_sqlite.py`, `sql/01_load_and_verify.sql`, `database/traffic.db` |
+| 1.1 Load into SQLite and verify | `load_to_sqlite.py`, `sql/01_load_and_verify.sql`, `database/traffic.sqlite` |
 | 1.2 Annual trends 2012-2017 | `sql/02_annual_trends.sql` -> `results/02_annual_trends_q1.csv` (raw totals, YoY change) and `_q2.csv` (coverage-adjusted) |
 | 1.3 Holiday temperature | `sql/03_holiday_temperature.sql` |
 | 2 Statistics and correlation | `sql/04_descriptive_stats.sql`, `stats_probability.py` |

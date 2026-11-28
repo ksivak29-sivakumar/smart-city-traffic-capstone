@@ -1,0 +1,4 @@
+.git
+**/__pycache__
+part3_machine_learning/mlruns
+*.zip
