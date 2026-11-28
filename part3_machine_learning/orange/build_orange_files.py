@@ -80,6 +80,7 @@ Q = {  # title -> (qualified_name, project)
     "k-Means": "Orange.widgets.unsupervised.owkmeans.OWKMeans",
     "Frequent Itemsets": "orangecontrib.associate.widgets.owitemsets.OWItemsets",
     "Association Rules": "orangecontrib.associate.widgets.owassociate.OWAssociationRules",
+    "Python Script": "Orange.widgets.data.owpythonscript.OWPythonScript",
 }
 PROJ = {"Frequent Itemsets": "Orange3-Associate", "Association Rules": "Orange3-Associate"}
 LEARNERS = {"Linear Regression", "Random Forest", "Gradient Boosting", "Neural Network", "Logistic Regression"}
@@ -144,3 +145,8 @@ workflow("05_association_rules.ows", "Association rules (requires the Orange3-As
          "File: data/traffic_association_items.tab. Mirrors the Apriori analysis in part3_machine_learning/src/unsupervised.py (min support ~0.05, min confidence ~0.6).",
          [("Binary items", "File", (60, 160)), ("Association Rules", "Association Rules", (320, 160))],
          [(0, 1, *D)])
+
+workflow("05b_association_rules_no_addon.ows", "Association rules WITHOUT the add-on (core Python Script widget)",
+         "File: data/traffic_association_items.tab. Paste scripts/apriori_python_script.py into the Python Script widget and press Run.",
+         [("Binary items", "File", (60, 160)), ("Apriori (Python Script)", "Python Script", (320, 160)), ("Rules", "Data Table", (580, 160))],
+         [(0, 1, *D), (1, 2, *D)])

@@ -22,3 +22,10 @@ Each **File** widget starts empty: double-click it and browse to the matching `.
 
 Expected results to compare with (Python, test 2018): gradient boosting MAE ~220 vehicles/h, R2 0.965; classifiers' accuracy is high because
 the congestion class is a direct function of the hour of day. Orange's learners use their own defaults, so numbers will differ slightly.
+
+
+## If the Orange3-Associate add-on will not install
+Use one of these (both need only core Orange):
+- **`workflows/05b_association_rules_no_addon.ows`**: File (`traffic_association_items.tab`) > **Python Script** > Data Table. Open the Python Script widget, replace its contents with `scripts/apriori_python_script.py`, press Run. Output: rule, support, confidence, lift (thresholds at the top of the script). The Apriori logic was tested outside Orange against a hand calculation; the Orange-specific lines (reading `in_data`, building `out_data`) were not run in Orange. In the Python Script widget the file reads its input as `in_data`.
+- **Ready-made rules:** open `data/association_rules_from_python.csv` (the richer day/season/time/weather rules from the Python project) with a File widget, then Data Table, and sort by lift.
+Rules that mention `high_risk_proxy` are partly circular (that label is defined from heavy traffic), so focus on the others.
