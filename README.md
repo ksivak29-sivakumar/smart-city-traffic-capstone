@@ -75,3 +75,10 @@ git remote add origin https://github.com/YOUR-USERNAME/smart-city-traffic-capsto
 git branch -M main && git push -u origin main
 ```
 Use a **public** repository (simplest for graders). Never commit passwords or tokens. The history in `git log` contains one commit per task.
+
+
+## Added in the final version
+- Executed notebooks: `part1_data_analytics/notebooks/`, `part2_python/notebooks/`, `part3_machine_learning/notebooks/` (rebuild with `make notebooks`).
+- SQLite: `part1_data_analytics/database/traffic.sqlite` plus `traffic_full_dump.sql`. Power BI: `part1_data_analytics/powerbi/pbip/`. Orange: `part3_machine_learning/orange/`.
+- MLOps / deployment / logging: `part3_machine_learning/{src/tracking.py,models/registry.json,mlruns,deployment/app.py}`, `Dockerfile`, `.github/workflows/ci.yml`, `Makefile`; logs in `part2_python/logs/`, `part2_python/pipeline.log`, `part3_machine_learning/pipeline_part3.log`.
+- `TEST_REPORT.md` states what was tested and what was not.
