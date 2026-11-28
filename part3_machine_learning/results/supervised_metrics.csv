@@ -1,0 +1,9 @@
+task,model,version,mae,r2,accuracy,precision,recall,f1,roc_auc
+regression,seasonal_naive_hour_x_weekday,baseline-only,264.8743,0.9438,,,,,
+regression,linear_regression,v1,594.0163,0.8519,,,,,
+regression,random_forest_regressor,v2,221.2576,0.9643,,,,,
+regression,hist_gradient_boosting_regressor,v3,219.877,0.9652,,,,,
+classification,logistic_regression,v1,,,0.9761,0.7928,0.9983,0.8838,0.9963
+classification,random_forest_classifier,v2,,,0.9844,0.8596,0.9899,0.9202,0.997
+classification,hist_gradient_boosting_classifier,v3,,,0.9853,0.8673,0.9899,0.9245,0.9976
+regression,mlp_regressor,v4,269.9139,0.9532,,,,,

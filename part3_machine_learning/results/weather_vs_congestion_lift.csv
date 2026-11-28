@@ -1,0 +1,5 @@
+weather,n_hours,Low,Medium,High,Severe
+clear,13364,1.162,1.068,0.892,0.877
+cloudy,15123,0.749,0.952,1.154,1.146
+low_visibility,3417,1.414,0.912,0.643,1.031
+precipitation,8669,1.025,1.013,1.039,0.922
