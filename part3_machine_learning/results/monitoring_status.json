@@ -1,0 +1,22 @@
+{
+  "overall_real_data_status": "ALERT",
+  "windows_real": 9,
+  "alerts_real": 9,
+  "warnings_real": 0,
+  "real_windows_error_status_counts": {
+    "PASS": 7,
+    "WARNING": 2
+  },
+  "real_windows_drift_status_counts": {
+    "ALERT": 9
+  },
+  "control_status": "PASS / Normal",
+  "simulated_incident_status": "ALERT / Requires investigation",
+  "reference_mae": 219.9,
+  "thresholds": {
+    "mae_warn_factor": 1.25,
+    "mae_alert_factor": 1.5,
+    "psi_warn": 0.1,
+    "psi_alert": 0.25
+  }
+}
