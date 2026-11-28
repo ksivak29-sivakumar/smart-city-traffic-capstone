@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "da4e3da78f01d406ec73",
+  "position": {
+    "x": 585,
+    "y": 443,
+    "z": 4002,
+    "height": 233,
+    "width": 662,
+    "tabOrder": 4002
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "traffic"
+                    }
+                  },
+                  "Property": "Temp_Sensor_Fault"
+                }
+              },
+              "queryRef": "traffic.Temp_Sensor_Fault",
+              "nativeQueryRef": "Temp_Sensor_Fault",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "traffic"
+                    }
+                  },
+                  "Property": "temp"
+                }
+              },
+              "queryRef": "traffic.temp",
+              "nativeQueryRef": "temp"
+            }
+          ]
+        },
+        "Size": {
+          "projections": []
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "traffic"
+                        }
+                      },
+                      "Property": "Temp_C"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(traffic.Temp_C)",
+              "nativeQueryRef": "Temp_C",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "traffic"
+                        }
+                      },
+                      "Property": "traffic_volume"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(traffic.traffic_volume)",
+              "nativeQueryRef": "traffic_volume"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "isDefaultSort": true
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f5246d2c65533c9546ca",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "traffic"
+                  }
+                },
+                "Property": "Temp_C"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "65b65128369e4bb8f571",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "traffic"
+                  }
+                },
+                "Property": "traffic_volume"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d3b5c09269f8625e6136",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "traffic"
+              }
+            },
+            "Property": "Temp_Sensor_Fault"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "9f64151a893066582d3a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "traffic"
+              }
+            },
+            "Property": "temp"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

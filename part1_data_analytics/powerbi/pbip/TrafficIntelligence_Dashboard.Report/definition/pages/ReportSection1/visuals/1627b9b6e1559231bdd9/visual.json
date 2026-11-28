@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "1627b9b6e1559231bdd9",
+  "position": {
+    "x": 17.819025522041763,
+    "y": 166.31090487238978,
+    "z": 3000,
+    "height": 233.13225058004639,
+    "width": 491.50812064965197,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "traffic"
+                    }
+                  },
+                  "Property": "Hour"
+                }
+              },
+              "queryRef": "traffic.Hour",
+              "nativeQueryRef": "Hour1",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "traffic"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "date_time"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Year"
+                }
+              },
+              "queryRef": "traffic.date_time.Variation.Date Hierarchy.Year",
+              "nativeQueryRef": "date_time Year"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Daily Avg Traffic"
+                }
+              },
+              "queryRef": "_Measures.Daily Avg Traffic",
+              "nativeQueryRef": "Daily Avg Traffic"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "HierarchyLevel": {
+                "Expression": {
+                  "Hierarchy": {
+                    "Expression": {
+                      "PropertyVariationSource": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "traffic"
+                          }
+                        },
+                        "Name": "Variation",
+                        "Property": "date_time"
+                      }
+                    },
+                    "Hierarchy": "Date Hierarchy"
+                  }
+                },
+                "Level": "Year"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  }
+}

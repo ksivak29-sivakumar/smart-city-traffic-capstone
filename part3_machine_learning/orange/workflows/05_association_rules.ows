@@ -1,16 +1,72 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheme version="2.0" title="Association rules (requires the Orange3-Associate add-on)" description="File: data/traffic_association_items.tab. Mirrors the Apriori analysis in part3_machine_learning/src/unsupervised.py (min support ~0.05, min confidence ~0.6).">
- <nodes>
-  <node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="Binary items" position="(60, 160)" />
-  <node id="1" name="Association Rules" qualified_name="orangecontrib.associate.widgets.owassociate.OWAssociationRules" project_name="Orange3-Associate" version="" title="Association Rules" position="(320, 160)" />
- </nodes>
- <links>
-  <link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
- </links>
- <annotations />
- <thumbnail />
- <node_properties />
- <session_state>
-  <window_groups />
- </session_state>
+<scheme version="2.0" title="Association rules WITHOUT the add-on (core Python Script widget)" description="File: data/traffic_association_items.tab. Paste scripts/apriori_python_script.py into the Python Script widget and press Run.">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="Binary items" position="(60, 160)" />
+		<node id="1" name="Python Script" qualified_name="Orange.widgets.data.owpythonscript.OWPythonScript" project_name="Orange3" version="" title="Apriori (Python Script)" position="(320, 160)" />
+		<node id="2" name="Data Table" qualified_name="Orange.widgets.obsolete.owtable.OWDataTable" project_name="" version="" title="Rules" position="(580, 160)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="1" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASVAgsAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjAxyZWNlbnRfcGF0aHOUXZQojB5v
+cmFuZ2V3aWRnZXQudXRpbHMuZmlsZWRpYWxvZ3OUjApSZWNlbnRQYXRolJOUKYGUfZQojAdhYnNw
+YXRolIxLQzovVXNlcnMva3NpdmEvRG93bmxvYWRzL29yYW5nZV9ub19hZGRvbi9kYXRhL3RyYWZm
+aWNfYXNzb2NpYXRpb25faXRlbXMudGFilIwGcHJlZml4lE6MB3JlbHBhdGiUTowFdGl0bGWUjACU
+jAVzaGVldJRoDowLZmlsZV9mb3JtYXSUTnViaAYpgZR9lChoCYyPQzovVXNlcnMva3NpdmEvRG93
+bmxvYWRzL3NtYXJ0LWNpdHktdHJhZmZpYy1jYXBzdG9uZSAoMikvc21hcnQtY2l0eS10cmFmZmlj
+LWNhcHN0b25lL3BhcnQzX21hY2hpbmVfbGVhcm5pbmcvb3JhbmdlL2RhdGEvdHJhZmZpY19mdWxs
+X29yYW5nZS50YWKUaAtOaAxOaA1oDmgPaA5oEE51YmgGKYGUfZQoaAmMlUM6L1VzZXJzL2tzaXZh
+L0Rvd25sb2Fkcy9zbWFydC1jaXR5LXRyYWZmaWMtY2Fwc3RvbmUgKDIpL3NtYXJ0LWNpdHktdHJh
+ZmZpYy1jYXBzdG9uZS9wYXJ0M19tYWNoaW5lX2xlYXJuaW5nL29yYW5nZS9kYXRhL3RyYWZmaWNf
+YXNzb2NpYXRpb25faXRlbXMudGFilGgLTmgMTmgNaA5oD2gOaBBOdWJoBimBlH2UKGgJjJ5DOi9V
+c2Vycy9rc2l2YS9Eb3dubG9hZHMvc21hcnQtY2l0eS10cmFmZmljLWNhcHN0b25lICgyKS9zbWFy
+dC1jaXR5LXRyYWZmaWMtY2Fwc3RvbmUvcGFydDNfbWFjaGluZV9sZWFybmluZy9vcmFuZ2UvZGF0
+YS90cmFmZmljX3JlZ3Jlc3Npb25fdHJhaW5fMjAxMl8yMDE3LnRhYpRoC05oDE5oDWgOaA9oDmgQ
+TnViaAYpgZR9lChoCYxBQzovVXNlcnMva3NpdmEvU3R1ZHkvQXNzaWdubWVudC93ZWVrNi82Qi9I
+ZWFydCBEaWFnbm9zaXMgRGF0YS5jc3aUaAtOaAxOaA1oDmgPaA5oEE51YmgGKYGUfZQoaAmMOkM6
+L1VzZXJzL2tzaXZhL1N0dWR5L0Fzc2lnbm1lbnQvd2VlazYvNkEvQ3VzdG9tZXIgZGF0YS5jc3aU
+aAtOaAxOaA1oDmgPaA5oEE51YmgGKYGUfZQoaAmML0M6L1VzZXJzL2tzaXZhL1N0dWR5L1dlZWs2
+L0xhYjIwL2hkYl9yZXNhbGUuY3N2lGgLTmgMTmgNaA5oD2gOaBBOdWJoBimBlH2UKGgJjClDOi9V
+c2Vycy9rc2l2YS9TdHVkeS9XZWVrNi9MQUIxOS9sb2FuLmNzdpRoC05oDE5oDWgOaA9oDmgQTnVi
+aAYpgZR9lChoCYwwQzovVXNlcnMva3NpdmEvU3R1ZHkvV2VlazYvTEFCMTgvc3VwZXJtYXJrZXQu
+Y3N2lGgLTmgMTmgNaA5oD2gOaBBOdWJoBimBlH2UKGgJjEJDOi9Qcm9ncmFtIEZpbGVzL09yYW5n
+ZS9MaWIvc2l0ZS1wYWNrYWdlcy9PcmFuZ2UvZGF0YXNldHMvaXJpcy50YWKUaAuMD3NhbXBsZS1k
+YXRhc2V0c5RoDIwIaXJpcy50YWKUaA1oDmgPaA5oEE51YmgGKYGUfZQoaAmMRUM6L1Byb2dyYW0g
+RmlsZXMvT3JhbmdlL0xpYi9zaXRlLXBhY2thZ2VzL09yYW5nZS9kYXRhc2V0cy90aXRhbmljLnRh
+YpRoC2gsaAyMC3RpdGFuaWMudGFilGgNaA5oD2gOaBBOdWJoBimBlH2UKGgJjEVDOi9Qcm9ncmFt
+IEZpbGVzL09yYW5nZS9MaWIvc2l0ZS1wYWNrYWdlcy9PcmFuZ2UvZGF0YXNldHMvaG91c2luZy50
+YWKUaAtoLGgMjAtob3VzaW5nLnRhYpRoDWgOaA9oDmgQTnViaAYpgZR9lChoCYxLQzovUHJvZ3Jh
+bSBGaWxlcy9PcmFuZ2UvTGliL3NpdGUtcGFja2FnZXMvT3JhbmdlL2RhdGFzZXRzL2hlYXJ0X2Rp
+c2Vhc2UudGFilGgLaCxoDIwRaGVhcnRfZGlzZWFzZS50YWKUaA1oDmgPaA5oEE51YmgGKYGUfZQo
+aAmMTEM6L1Byb2dyYW0gRmlsZXMvT3JhbmdlL0xpYi9zaXRlLXBhY2thZ2VzL09yYW5nZS9kYXRh
+c2V0cy9icm93bi1zZWxlY3RlZC50YWKUaAtoLGgMjBJicm93bi1zZWxlY3RlZC50YWKUaA1oDmgP
+aA5oEE51YmgGKYGUfZQoaAmMQUM6L1Byb2dyYW0gRmlsZXMvT3JhbmdlL0xpYi9zaXRlLXBhY2th
+Z2VzL09yYW5nZS9kYXRhc2V0cy96b28udGFilGgLaCxoDIwHem9vLnRhYpRoDWgOaA9oDmgQTnVi
+ZYwLcmVjZW50X3VybHOUXZSME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAAAoAAAAEM
+AAAFAQAAA0wAAAKBAAABKwAABQAAAANLAAAAAAAAAAAHgAAAAoEAAAErAAAFAAAAA0uUjAtzaGVl
+dF9uYW1lc5R9lIwGc291cmNllEsAjAN1cmyUaA6MDWRvbWFpbl9lZGl0b3KUfZSMC19fdmVyc2lv
+bl9flEsBjBBjb250ZXh0X3NldHRpbmdzlF2UjBVvcmFuZ2V3aWRnZXQuc2V0dGluZ3OUjAdDb250
+ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojAl2YXJpYWJsZXOUXZRoSn2UaFZdlChdlCiMCXJ1c2hf
+aG91cpSMFE9yYW5nZS5kYXRhLnZhcmlhYmxllIwQRGlzY3JldGVWYXJpYWJsZZSTlEsAjAQwLCAx
+lIhlXZQojAd3ZWVrZW5klGheSwCMBDAsIDGUiGVdlCiMB2hvbGlkYXmUaF5LAIwEMCwgMZSIZV2U
+KIwNcHJlY2lwaXRhdGlvbpRoXksAjAQwLCAxlIhlXZQojA5sb3dfdmlzaWJpbGl0eZRoXksAjAQw
+LCAxlIhlXZQojA1jb2xkX2JlbG93XzBDlGheSwCMBDAsIDGUiGVdlCiMDWhvdF9hYm92ZV8yNUOU
+aF5LAIwEMCwgMZSIZV2UKIwNaGVhdnlfdHJhZmZpY5RoXksAjAQwLCAxlIhlXZQojA9oaWdoX3Jp
+c2tfcHJveHmUaF5LAIwEMCwgMZSIZWVzaExLAXWMCmF0dHJpYnV0ZXOUKIwJcnVzaF9ob3VylF2U
+KIwBMJSMATGUZYaUjAd3ZWVrZW5klF2UKGh7aHxlhpSMB2hvbGlkYXmUXZQoaHtofGWGlIwNcHJl
+Y2lwaXRhdGlvbpRdlChoe2h8ZYaUjA5sb3dfdmlzaWJpbGl0eZRdlChoe2h8ZYaUjA1jb2xkX2Jl
+bG93XzBDlF2UKGh7aHxlhpSMDWhvdF9hYm92ZV8yNUOUXZQoaHtofGWGlIwNaGVhdnlfdHJhZmZp
+Y5RdlChoe2h8ZYaUjA9oaWdoX3Jpc2tfcHJveHmUXZQoaHtofGWGlHSUjAVtZXRhc5QpjApjbGFz
+c192YXJzlCmMEm1vZGlmaWVkX3ZhcmlhYmxlc5RdlHViYXUu
+</properties>
+		<properties node_id="1" format="literal">{'controlAreaVisible': True, 'currentScriptIndex': 0, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02/\x00\x00\x00\xb9\x00\x00\x05P\x00\x00\x030\x00\x00\x020\x00\x00\x00\xd8\x00\x00\x05O\x00\x00\x03/\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x020\x00\x00\x00\xd8\x00\x00\x05O\x00\x00\x03/', 'scriptLibrary': [{'name': 'Table from numpy', 'script': 'import numpy as np\nfrom Orange.data import Table, Domain, ContinuousVariable, DiscreteVariable\n\ndomain = Domain([ContinuousVariable("age"),\n                 ContinuousVariable("height"),\n                 DiscreteVariable("gender", values=("M", "F"))])\narr = np.array([\n  [25, 186, 0],\n  [30, 164, 1]])\nout_data = Table.from_numpy(domain, arr)\n', 'filename': None}], 'scriptText': 'import numpy as np\nfrom Orange.data import Table, Domain, ContinuousVariable, DiscreteVariable\n\ndomain = Domain([ContinuousVariable("age"),\n                 ContinuousVariable("height"),\n                 DiscreteVariable("gender", values=("M", "F"))])\narr = np.array([\n  [25, 186, 0],\n  [30, 164, 1]])\nout_data = Table.from_numpy(domain, arr)\n', 'splitterState': b'\x00\x00\x00\xff\x00\x00\x00\x01\x00\x00\x00\x02\x00\x00\x00\x89\x00\x00\x00I\x01\xff\xff\xff\xff\x01\x00\x00\x00\x02\x00', 'vimModeEnabled': False, '__version__': 2}</properties>
+		<properties node_id="2" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02\x80\x00\x00\x01\x14\x00\x00\x06\xea\x00\x00\x03\xa3\x00\x00\x02\x81\x00\x00\x013\x00\x00\x06\xe9\x00\x00\x03\xa2\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x02\x81\x00\x00\x013\x00\x00\x06\xe9\x00\x00\x03\xa2', 'select_rows': True, 'selected_cols': [], 'selected_rows': [], 'show_attribute_labels': True, 'show_distributions': True, '__version__': 2}</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
 </scheme>

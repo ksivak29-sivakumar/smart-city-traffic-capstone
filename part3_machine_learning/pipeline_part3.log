@@ -146,3 +146,67 @@ Peak hours for proxy label: {7: 0.185, 6: 0.181, 8: 0.17, 9: 0.163}
 2026-11-28 12:10:01 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation
 2026-11-28 12:10:01 | INFO     | __main__ | Summarised 7 tracked runs across 3 experiments -> results/experiment_runs.csv
 2026-11-28 12:10:01 | INFO     | __main__ | Wrote results/model_versions.md
+2026-11-28 22:29:25 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 22:29:25 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 22:29:25 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
+2026-11-28 22:29:27 | INFO     | __main__ | Reference MAE (2018 hold-out) = 225.9; thresholds: warn 282.4, alert 338.9
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-01 (real): ALERT / Requires investigation - error drift: MAE 309 = 1.37 x reference 226; feature drift: PSI(clouds_all)=1.33
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-02 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.49
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-03 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.53
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-04 (real): ALERT / Requires investigation - error drift: MAE 310 = 1.37 x reference 226; feature drift: PSI(rain_log1p)=0.70
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-05 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.54
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-06 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.86
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-07 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.63
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-08 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.31
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring 2018-09 (real): ALERT / Requires investigation - feature drift: PSI(rain_log1p)=0.65
+2026-11-28 22:29:27 | WARNING  | __main__ | Monitoring SIMULATED incident (temp sensor fault + counter outage): ALERT / Requires investigation - error drift: MAE 1325 = 5.87 x reference 226; feature drift: PSI(temp_c)=1.49
+2026-11-28 22:29:27 | INFO     | __main__ | Monitoring CONTROL (random training-period hours, no drift expected): PASS / Normal (MAE 224, max PSI 0.063 on rain_log1p)
+2026-11-28 22:29:27 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation
+2026-11-28 22:32:46 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 22:32:46 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 22:32:46 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
+2026-11-28 22:32:48 | INFO     | __main__ | Reference MAE (2018 hold-out) = 225.9; thresholds: warn 282.4, alert 338.9
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-01 (real): ALERT / Requires investigation - error drift: MAE 309 = 1.37 x reference 226; feature drift: PSI(clouds_all)=1.33
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-02 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.49
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-03 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.53
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-04 (real): ALERT / Requires investigation - error drift: MAE 310 = 1.37 x reference 226; feature drift: PSI(rain_log1p)=0.70
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-05 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.54
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-06 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.86
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-07 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.63
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-08 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.31
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring 2018-09 (real): ALERT / Requires investigation - feature drift: PSI(rain_log1p)=0.65
+2026-11-28 22:32:48 | WARNING  | __main__ | Monitoring SIMULATED incident (temp sensor fault + counter outage): ALERT / Requires investigation - error drift: MAE 1325 = 5.87 x reference 226; feature drift: PSI(temp_c)=1.49
+2026-11-28 22:32:48 | INFO     | __main__ | Monitoring CONTROL (random training-period hours, no drift expected): PASS / Normal (MAE 224, max PSI 0.063 on rain_log1p)
+2026-11-28 22:32:48 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation
+2026-11-28 22:32:50 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 22:32:50 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 22:32:50 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
+2026-11-28 22:32:52 | INFO     | __main__ | Reference MAE (2018 hold-out) = 225.9; thresholds: warn 282.4, alert 338.9
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-01 (real): ALERT / Requires investigation - error drift: MAE 309 = 1.37 x reference 226; feature drift: PSI(clouds_all)=1.33
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-02 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.49
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-03 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.53
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-04 (real): ALERT / Requires investigation - error drift: MAE 310 = 1.37 x reference 226; feature drift: PSI(rain_log1p)=0.70
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-05 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.54
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-06 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.86
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-07 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.63
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-08 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.31
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring 2018-09 (real): ALERT / Requires investigation - feature drift: PSI(rain_log1p)=0.65
+2026-11-28 22:32:52 | WARNING  | __main__ | Monitoring SIMULATED incident (temp sensor fault + counter outage): ALERT / Requires investigation - error drift: MAE 1325 = 5.87 x reference 226; feature drift: PSI(temp_c)=1.49
+2026-11-28 22:32:52 | INFO     | __main__ | Monitoring CONTROL (random training-period hours, no drift expected): PASS / Normal (MAE 224, max PSI 0.063 on rain_log1p)
+2026-11-28 22:32:52 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation
+2026-11-28 22:33:50 | INFO     | src.common | Loaded Part 2 features: 40573 rows x 43 columns (2012-10-02 -> 2018-09-30)
+2026-11-28 22:33:50 | INFO     | src.common | Proxy label: high_risk prevalence 7.72% (3134 of 40573 hours); thresholds Q1=1249 Q2=3428 Q3=4952
+2026-11-28 22:33:50 | INFO     | src.common | Chronological split: train=34040 rows (<= 2017), test=6533 rows (> 2017)
+2026-11-28 22:33:52 | INFO     | __main__ | Reference MAE (2018 hold-out) = 225.9; thresholds: warn 282.4, alert 338.9
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-01 (real): ALERT / Requires investigation - error drift: MAE 309 = 1.37 x reference 226; feature drift: PSI(clouds_all)=1.33
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-02 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.49
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-03 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.53
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-04 (real): ALERT / Requires investigation - error drift: MAE 310 = 1.37 x reference 226; feature drift: PSI(rain_log1p)=0.70
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-05 (real): ALERT / Requires investigation - feature drift: PSI(temp_c)=0.54
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-06 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.86
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-07 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=0.63
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-08 (real): ALERT / Requires investigation - feature drift: PSI(clouds_all)=1.31
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring 2018-09 (real): ALERT / Requires investigation - feature drift: PSI(rain_log1p)=0.65
+2026-11-28 22:33:52 | WARNING  | __main__ | Monitoring SIMULATED incident (temp sensor fault + counter outage): ALERT / Requires investigation - error drift: MAE 1325 = 5.87 x reference 226; feature drift: PSI(temp_c)=1.49
+2026-11-28 22:33:52 | INFO     | __main__ | Monitoring CONTROL (random training-period hours, no drift expected): PASS / Normal (MAE 224, max PSI 0.063 on rain_log1p)
+2026-11-28 22:33:52 | INFO     | __main__ | Overall status on real 2018 windows: ALERT (9 alerts, 0 warnings); simulated incident -> ALERT / Requires investigation

@@ -34,7 +34,17 @@ table _Measures
 	measure 'Daily Avg Traffic' = AVERAGE ( traffic[traffic_volume] )
 		lineageTag: 7c5740ab-71cc-4ca3-bcb6-0218a2ac7598
 
+	column x
+		dataType: string
+		lineageTag: 3ab86e1d-23f0-4096-9a92-1969fc72914a
+		summarizeBy: none
+		sourceColumn: x
+
+		annotation SummarizationSetBy = Automatic
+
 	partition _Measures = m
 		mode: import
-		source =
-			let Source = #table({"x"}, {{1}}) in Source
+		source = let Source = #table({"x"}, {{1}}) in Source
+
+	annotation PBI_ResultType = Table
+

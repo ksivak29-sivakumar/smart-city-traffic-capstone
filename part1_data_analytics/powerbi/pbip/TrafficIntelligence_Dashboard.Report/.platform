@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "TrafficIntelligence_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "efb0cc8a-ca75-4174-ad6a-22aa54b88781"
+  }
+}

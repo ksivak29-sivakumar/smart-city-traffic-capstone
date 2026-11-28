@@ -1,2 +1,0 @@
-expression DataPath = "C:\\capstone\\data\\raw\\Metro_Interstate_Traffic_Volume.csv" meta [IsParameterQueryRequired=true, Type="Text", IsParameterQuery=true]
-	lineageTag: eb173f21-091c-42c7-a651-50674a0063e2

@@ -71,7 +71,7 @@ DEBUG = intermediate values (quartile thresholds, scaling parameters, monthly im
 
 ## Publishing to GitHub
 ```bash
-git remote add origin https://github.com/YOUR-USERNAME/smart-city-traffic-capstone.git
+git remote add origin https://github.com/ksivak29-sivakumar/smart-city-traffic-capstone.git
 git branch -M main && git push -u origin main
 ```
 Use a **public** repository (simplest for graders). Never commit passwords or tokens. The history in `git log` contains one commit per task.

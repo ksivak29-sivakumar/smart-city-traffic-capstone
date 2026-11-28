@@ -1,6 +1,6 @@
 // Power Query (M) - paste into Power BI Desktop > Transform data > Home > Advanced Editor. Fix the file path.
 let
-    Source        = Csv.Document(File.Contents("C:\path\to\Metro_Interstate_Traffic_Volume.csv"),
+    Source        = Csv.Document(File.Contents("C:\Users\ksiva\Downloads\smart-city-traffic-capstone\data\raw\Metro_Interstate_Traffic_Volume.csv"),
                         [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
     Promoted      = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
     Typed         = Table.TransformColumnTypes(Promoted, {

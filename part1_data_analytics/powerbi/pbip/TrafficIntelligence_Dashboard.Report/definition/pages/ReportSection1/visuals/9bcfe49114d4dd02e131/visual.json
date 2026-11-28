@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "9bcfe49114d4dd02e131",
+  "position": {
+    "x": 93.549883990719252,
+    "y": 0,
+    "z": 2000,
+    "height": 109.88399071925754,
+    "width": 299.953596287703,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Hours Analysed"
+                }
+              },
+              "queryRef": "_Measures.Total Hours Analysed",
+              "nativeQueryRef": "Total Hours Analysed"
+            }
+          ]
+        }
+      }
+    },
+    "autoSelectVisualType": true
+  }
+}

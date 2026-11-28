@@ -1,0 +1,10 @@
+relationship 63a4974e-b1db-4d5f-8bab-6965d8675802
+	joinOnDateBehavior: datePartOnly
+	fromColumn: traffic.date_time
+	toColumn: LocalDateTable_03506f58-81ed-473e-9848-93adddce26ca.Date
+
+relationship 2b39c02c-f0fb-42d4-9d59-4951c69d2f92
+	joinOnDateBehavior: datePartOnly
+	fromColumn: traffic.Date
+	toColumn: LocalDateTable_3eecd0e3-445c-4dc5-80dd-224f5f831ba6.Date
+

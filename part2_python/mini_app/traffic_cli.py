@@ -125,7 +125,7 @@ def cmd_weather(df, args) -> str:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="traffic_cli", description="Query the processed Minneapolis I-94 traffic dataset")
     p.add_argument("--debug", action="store_true", help="show DEBUG logs")
-    sub = p.add_subparsers(dest="command", required=True)
+    sub = p.add_subparsers(dest="command")                     # optional: no command -> show help (see main)
     sub.add_parser("at", help="traffic and weather at a date/time").add_argument("--datetime", required=True, help="'YYYY-MM-DD HH:MM'")
     k = sub.add_parser("peak", help="highest-traffic hours"); k.add_argument("--top", type=int, default=5); k.add_argument("--day-type", choices=list(DAY_TYPES))
     sub.add_parser("compare", help="weekday vs weekend")
@@ -140,8 +140,20 @@ COMMANDS = {"at": cmd_at, "peak": cmd_peak, "compare": cmd_compare, "recommend":
 
 
 def main(argv=None) -> int:
-    from log_config import setup_logging                   # entry point configures handlers
-    args = build_parser().parse_args(argv)
+    import importlib.util
+
+    log_config_path = HERE.parent / "log_config.py"
+    spec = importlib.util.spec_from_file_location("log_config", log_config_path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Cannot load logging configuration from {log_config_path}")
+    log_config = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(log_config)
+    setup_logging = log_config.setup_logging             # entry point configures handlers
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    if args.command is None:                                   # run with no command: show usage instead of failing
+        parser.print_help()
+        return 0
     setup_logging(LOG_FILE, debug=args.debug, mode="a")
     arg_text = {k: v for k, v in vars(args).items() if k not in ("command", "debug") and v is not None}
     logger.info("Command invoked: %s | arguments: %s", args.command, arg_text)

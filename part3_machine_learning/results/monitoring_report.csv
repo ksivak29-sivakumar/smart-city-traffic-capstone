@@ -1,12 +1,12 @@
 window,rows,mae,mae_ratio,error_status,max_psi_feature,max_psi,drift_status,status,label,reasons
-"CONTROL (random training-period hours, no drift expected)",600,217.8,0.99,PASS,rain_log1p,0.063,PASS,PASS,PASS / Normal,
-2018-01 (real),742,303.6,1.38,WARNING,clouds_all,1.33,ALERT,ALERT,ALERT / Requires investigation,error drift: MAE 304 = 1.38 x reference 220; feature drift: PSI(clouds_all)=1.33
-2018-02 (real),672,246.0,1.12,PASS,clouds_all,0.493,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(clouds_all)=0.49
-2018-03 (real),733,221.0,1.0,PASS,temp_c,0.535,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(temp_c)=0.53
-2018-04 (real),720,304.5,1.39,WARNING,rain_log1p,0.702,ALERT,ALERT,ALERT / Requires investigation,error drift: MAE 305 = 1.39 x reference 220; feature drift: PSI(rain_log1p)=0.70
-2018-05 (real),743,185.9,0.85,PASS,temp_c,0.538,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(temp_c)=0.54
-2018-06 (real),719,167.1,0.76,PASS,clouds_all,1.86,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(clouds_all)=1.86
-2018-07 (real),744,200.5,0.91,PASS,clouds_all,0.629,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(clouds_all)=0.63
-2018-08 (real),740,172.1,0.78,PASS,clouds_all,1.314,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(clouds_all)=1.31
-2018-09 (real),720,180.4,0.82,PASS,rain_log1p,0.652,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(rain_log1p)=0.65
-SIMULATED incident (temp sensor fault + counter outage),600,1320.1,6.0,ALERT,temp_c,1.493,ALERT,ALERT,ALERT / Requires investigation,error drift: MAE 1320 = 6.00 x reference 220; feature drift: PSI(temp_c)=1.49
+"CONTROL (random training-period hours, no drift expected)",600,224.0,0.99,PASS,rain_log1p,0.063,PASS,PASS,PASS / Normal,
+2018-01 (real),742,308.9,1.37,WARNING,clouds_all,1.33,ALERT,ALERT,ALERT / Requires investigation,error drift: MAE 309 = 1.37 x reference 226; feature drift: PSI(clouds_all)=1.33
+2018-02 (real),672,252.2,1.12,PASS,clouds_all,0.493,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(clouds_all)=0.49
+2018-03 (real),733,226.2,1.0,PASS,temp_c,0.535,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(temp_c)=0.53
+2018-04 (real),720,310.2,1.37,WARNING,rain_log1p,0.702,ALERT,ALERT,ALERT / Requires investigation,error drift: MAE 310 = 1.37 x reference 226; feature drift: PSI(rain_log1p)=0.70
+2018-05 (real),743,193.3,0.86,PASS,temp_c,0.538,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(temp_c)=0.54
+2018-06 (real),719,174.0,0.77,PASS,clouds_all,1.86,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(clouds_all)=1.86
+2018-07 (real),744,206.6,0.91,PASS,clouds_all,0.629,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(clouds_all)=0.63
+2018-08 (real),740,178.1,0.79,PASS,clouds_all,1.314,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(clouds_all)=1.31
+2018-09 (real),720,185.8,0.82,PASS,rain_log1p,0.652,ALERT,ALERT,ALERT / Requires investigation,feature drift: PSI(rain_log1p)=0.65
+SIMULATED incident (temp sensor fault + counter outage),600,1325.0,5.87,ALERT,temp_c,1.493,ALERT,ALERT,ALERT / Requires investigation,error drift: MAE 1325 = 5.87 x reference 226; feature drift: PSI(temp_c)=1.49

@@ -1,6 +1,3 @@
-"""Task 1.1 - Load the Metro Interstate traffic CSV into SQLite and verify the load.
-Usage (from repo root):  python part1_data_analytics/load_to_sqlite.py
-"""
 import logging
 import sqlite3
 import sys

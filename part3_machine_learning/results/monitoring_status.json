@@ -12,7 +12,7 @@
   },
   "control_status": "PASS / Normal",
   "simulated_incident_status": "ALERT / Requires investigation",
-  "reference_mae": 219.9,
+  "reference_mae": 225.9,
   "thresholds": {
     "mae_warn_factor": 1.25,
     "mae_alert_factor": 1.5,

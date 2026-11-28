@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-SG
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop","TMDLView_Desktop"]
+
+annotation PBI_QueryOrder = ["traffic","_Measures","DataPath"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+ref table traffic
+ref table _Measures
+ref table DateTableTemplate_c9248948-2d0d-435c-b7da-759eff35b80a
+ref table LocalDateTable_03506f58-81ed-473e-9848-93adddce26ca
+ref table LocalDateTable_3eecd0e3-445c-4dc5-80dd-224f5f831ba6
+

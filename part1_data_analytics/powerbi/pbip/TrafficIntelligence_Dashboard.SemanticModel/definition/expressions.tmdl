@@ -1,0 +1,5 @@
+expression DataPath = "C:\Users\ksiva\Downloads\smart-city-traffic-capstone\data\raw\Metro_Interstate_Traffic_Volume.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: eb173f21-091c-42c7-a651-50674a0063e2
+
+	annotation PBI_ResultType = Text
+

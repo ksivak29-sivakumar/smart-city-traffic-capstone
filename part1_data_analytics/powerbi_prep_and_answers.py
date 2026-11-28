@@ -1,8 +1,3 @@
-"""Task 4 support - reproduce the Power Query preparation in pandas, answer the dashboard questions numerically and render a layout preview.
-Power BI Desktop (.pbix) is a Windows GUI application and cannot be generated from a script; powerbi/ therefore holds the M script,
-DAX measures, build guide, prepared data, verified answers and a preview PNG.
-Usage (from repo root):  python part1_data_analytics/powerbi_prep_and_answers.py
-"""
 import json
 import logging
 import sys

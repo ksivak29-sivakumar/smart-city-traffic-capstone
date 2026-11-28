@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "805b3c467ac3f88b2008",
+  "position": {
+    "x": 18,
+    "y": 442.5,
+    "z": 4001,
+    "height": 233,
+    "width": 492,
+    "tabOrder": 4001
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "traffic"
+                    }
+                  },
+                  "Property": "weather_main"
+                }
+              },
+              "queryRef": "traffic.weather_main",
+              "nativeQueryRef": "weather_main",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "traffic"
+                        }
+                      },
+                      "Property": "Hour"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(traffic.Hour)",
+              "nativeQueryRef": "Hour"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Traffic by Weather"
+                }
+              },
+              "queryRef": "_Measures.Avg Traffic by Weather",
+              "nativeQueryRef": "Avg Traffic by Weather"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "traffic"
+                      }
+                    },
+                    "Property": "Hour"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "dd5e73f6dce6ed353a88",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "traffic"
+              }
+            },
+            "Property": "weather_main"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a22cdfa6e36c65ca8dcd",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "traffic"
+                  }
+                },
+                "Property": "Hour"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4edb7d92a40c035b6c66",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Avg Traffic by Weather"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

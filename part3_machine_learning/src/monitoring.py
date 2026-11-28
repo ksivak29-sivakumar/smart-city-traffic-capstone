@@ -12,6 +12,12 @@ import argparse
 import json
 import logging
 import sys
+from pathlib import Path
+
+if __package__ in (None, ""):          # run as a plain script (e.g. VS Code "Run/Debug Current File"): make `src` importable as a package
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import src                         # noqa: F401,E402
+    __package__ = "src"
 
 import joblib
 import numpy as np

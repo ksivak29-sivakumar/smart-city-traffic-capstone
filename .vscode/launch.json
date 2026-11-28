@@ -1,0 +1,46 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Flask API (deployment/app.py)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/part3_machine_learning/deployment/app.py",
+            "cwd": "${workspaceFolder}/part3_machine_learning",
+            "python": "C:\\Users\\ksiva\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "src module: current file (python -m src.<file>)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.${fileBasenameNoExtension}",
+            "cwd": "${workspaceFolder}/part3_machine_learning",
+            "python": "C:\\Users\\ksiva\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Traffic CLI (prompts for args)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "mini_app.traffic_cli",
+            "args": "${command:pickArgs}",
+            "cwd": "${workspaceFolder}/part2_python",
+            "python": "C:\\Users\\ksiva\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Python: Current File (3.14)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${workspaceFolder}/part3_machine_learning",
+            "python": "C:\\Users\\ksiva\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

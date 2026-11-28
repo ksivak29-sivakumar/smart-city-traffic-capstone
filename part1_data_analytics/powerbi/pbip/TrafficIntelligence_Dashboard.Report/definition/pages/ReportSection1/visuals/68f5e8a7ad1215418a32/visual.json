@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "68f5e8a7ad1215418a32",
+  "position": {
+    "x": 546.45011600928069,
+    "y": 0,
+    "z": 0,
+    "height": 123.95014381591564,
+    "width": 249.1275167785235,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Traffic Volume"
+                }
+              },
+              "queryRef": "_Measures.Average Traffic Volume",
+              "nativeQueryRef": "Average Traffic Volume"
+            }
+          ]
+        }
+      }
+    },
+    "autoSelectVisualType": true
+  }
+}
