@@ -1,0 +1,83 @@
+{
+  "data_quality": {
+    "rows": 48204,
+    "columns": 9,
+    "null_counts": {
+      "holiday": 48143
+    },
+    "null_note": "Only 'holiday' has nulls: null means 'not a holiday' and is replaced with 'None'.",
+    "dtypes_in_csv": {
+      "holiday": "str",
+      "temp": "float64",
+      "rain_1h": "float64",
+      "snow_1h": "float64",
+      "clouds_all": "int64",
+      "weather_main": "str",
+      "weather_description": "str",
+      "date_time": "str",
+      "traffic_volume": "int64"
+    },
+    "temp_zero_kelvin_rows": 10,
+    "rain_gt_100mm_rows": 1,
+    "duplicate_full_rows": 17,
+    "rows_sharing_a_timestamp": 13074,
+    "traffic_category_counts": {
+      "Low": 31237,
+      "Medium": 9867,
+      "High": 7100
+    }
+  },
+  "answers": {
+    "visual_A": {
+      "yearly_mean_of_daily_avg": {
+        "2015": 3233.0,
+        "2016": 3199.0,
+        "2017": 3348.0
+      },
+      "days_covered": {
+        "2015": 195,
+        "2016": 366,
+        "2017": 365
+      }
+    },
+    "visual_B": {
+      "2017_peak_hour": 16,
+      "2017_peak_avg": 5797.5,
+      "2017_lowest_hour": 3,
+      "2017_lowest_avg": 381.7
+    },
+    "visual_C": {
+      "highest": {
+        "weather": "Clouds",
+        "avg": 3618.4,
+        "n": 15164
+      },
+      "lowest": {
+        "weather": "Squall",
+        "avg": 2061.8,
+        "n": 4
+      },
+      "difference": 1556.6,
+      "lowest_among_groups_with_n_ge_100": {
+        "weather": "Fog",
+        "avg": 2703.7
+      },
+      "difference_n_ge_100": 914.7000000000003
+    },
+    "visual_D": {
+      "pearson_r": 0.1322913150731313,
+      "best_5C_band_n_ge_100": "(30, 35]",
+      "best_band_avg": 4781.0,
+      "bands_with_fewer_than_100_rows": [
+        "(35, 40]"
+      ],
+      "outlier_zero_kelvin_rows": 10
+    },
+    "kpis": {
+      "total_hours_analysed": 48204,
+      "distinct_hours": 40575,
+      "avg_traffic": 3259.8,
+      "avg_temp_c": 8.11
+    }
+  }
+}

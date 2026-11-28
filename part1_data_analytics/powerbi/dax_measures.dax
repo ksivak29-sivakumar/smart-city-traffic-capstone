@@ -1,0 +1,17 @@
+-- Create in a table called "_Measures" (Modeling > New measure). Query/table name: traffic
+
+Total Hours Analysed   = COUNTROWS ( traffic )                         -- 48,204 records (40,575 distinct timestamps)
+Distinct Hours         = DISTINCTCOUNT ( traffic[date_time] )
+Average Traffic Volume = AVERAGE ( traffic[traffic_volume] )
+Average Temperature C  = CALCULATE ( AVERAGE ( traffic[Temp_C] ), traffic[Temp_Sensor_Fault] = FALSE () )
+
+Congested Hours = CALCULATE ( COUNTROWS ( traffic ), traffic[traffic_volume] > 5500 )
+Congestion Rate = DIVIDE ( [Congested Hours], [Total Hours Analysed] )
+
+Avg Traffic by Weather = AVERAGE ( traffic[traffic_volume] )
+Highest Weather Avg    = MAXX ( VALUES ( traffic[weather_main] ), [Avg Traffic by Weather] )
+Lowest Weather Avg     = MINX ( VALUES ( traffic[weather_main] ), [Avg Traffic by Weather] )
+Weather Avg Gap        = [Highest Weather Avg] - [Lowest Weather Avg]
+-- Tip: visual-level filter COUNTROWS(traffic) >= 100 hides Squall (n=4) and Smoke (n=20).
+
+Daily Avg Traffic = AVERAGE ( traffic[traffic_volume] )               -- Visual A: Date on axis, filter Year in {2015,2016,2017}
