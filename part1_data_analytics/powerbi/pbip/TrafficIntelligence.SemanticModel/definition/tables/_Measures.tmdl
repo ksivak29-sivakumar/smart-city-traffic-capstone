@@ -1,0 +1,40 @@
+table _Measures
+	lineageTag: defb19a5-ab6b-4387-9619-95bddb7558e9
+
+	measure 'Total Hours Analysed' = COUNTROWS ( traffic )
+		lineageTag: 2665134a-abd1-419b-b5c0-afcecdc02cd7
+
+	measure 'Distinct Hours' = DISTINCTCOUNT ( traffic[date_time] )
+		lineageTag: 7197d296-eb63-4c81-83fa-abb181564668
+
+	measure 'Average Traffic Volume' = AVERAGE ( traffic[traffic_volume] )
+		lineageTag: 62d9696c-2a30-4225-b944-4fd4f7f08dfa
+
+	measure 'Average Temperature C' = CALCULATE ( AVERAGE ( traffic[Temp_C] ), traffic[Temp_Sensor_Fault] = FALSE () )
+		lineageTag: 5804c8aa-23a3-4061-96f5-e860c06e6463
+
+	measure 'Congested Hours' = CALCULATE ( COUNTROWS ( traffic ), traffic[traffic_volume] > 5500 )
+		lineageTag: ed69db84-1260-405c-9def-73c7bbb2ffbc
+
+	measure 'Congestion Rate' = DIVIDE ( [Congested Hours], [Total Hours Analysed] )
+		lineageTag: 2d542afc-f1eb-4efa-a03d-67c6d3c7ea41
+
+	measure 'Avg Traffic by Weather' = AVERAGE ( traffic[traffic_volume] )
+		lineageTag: 369ef298-6252-4d1e-9477-bc70c7ac755d
+
+	measure 'Highest Weather Avg' = MAXX ( VALUES ( traffic[weather_main] ), [Avg Traffic by Weather] )
+		lineageTag: 862cd0e9-b44e-4cb4-84c9-aaad617a6982
+
+	measure 'Lowest Weather Avg' = MINX ( VALUES ( traffic[weather_main] ), [Avg Traffic by Weather] )
+		lineageTag: ed0b2ea1-7b25-4ec8-bd14-18e149ba5ba8
+
+	measure 'Weather Avg Gap' = [Highest Weather Avg] - [Lowest Weather Avg]
+		lineageTag: 072d0cdf-7263-4971-8bf4-849411065eb7
+
+	measure 'Daily Avg Traffic' = AVERAGE ( traffic[traffic_volume] )
+		lineageTag: 7c5740ab-71cc-4ca3-bcb6-0218a2ac7598
+
+	partition _Measures = m
+		mode: import
+		source =
+			let Source = #table({"x"}, {{1}}) in Source
