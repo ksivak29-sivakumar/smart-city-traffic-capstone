@@ -18,7 +18,7 @@ Each **File** widget starts empty: double-click it and browse to the matching `.
 2. `02_regression_models.ows` - Linear Regression, Random Forest, Gradient Boosting, Neural Network > Test and Score. Connect *Train* to the data input and *Test 2018* to the test input, then select **Test on test data**.
 3. `03_classification_congestion.ows` - Logistic Regression, Random Forest, Gradient Boosting > Test and Score > Confusion Matrix (same setup).
 4. `04_clustering_kmeans.ows` - k-Means (set 2 to 8 clusters, read silhouette) > table, scatter plot, box plot of volume by cluster.
-5. `05_association_rules.ows` - needs **Options > Add-ons > Orange3-Associate**. Suggested support 5%, confidence 60%.
+5. `05_association_rules.ows` - needs **Options > Add-ons > Orange3-Associate** installed BEFORE opening the file (otherwise Orange shows a missing-widget error). File > Association Rules; support 5%, confidence 60%. Every item is a 0/1 column, so rules appear as `rush_hour=1`; use the widget's filter (e.g. antecedent/consequent contains `=1`) to hide the uninformative `=0` items. If the file still will not open, drag **Association Rules** onto the canvas and connect File to it by hand: only two widgets.
 
 Expected results to compare with (Python, test 2018): gradient boosting MAE ~220 vehicles/h, R2 0.965; classifiers' accuracy is high because
 the congestion class is a direct function of the hour of day. Orange's learners use their own defaults, so numbers will differ slightly.

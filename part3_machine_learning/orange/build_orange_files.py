@@ -78,8 +78,8 @@ Q = {  # title -> (qualified_name, project)
     "Test and Score": "Orange.widgets.evaluate.owtestandscore.OWTestAndScore", "Predictions": "Orange.widgets.evaluate.owpredictions.OWPredictions",
     "Confusion Matrix": "Orange.widgets.evaluate.owconfusionmatrix.OWConfusionMatrix",
     "k-Means": "Orange.widgets.unsupervised.owkmeans.OWKMeans",
-    "Frequent Itemsets": "orangecontrib.associate.widgets.owfrequentitemsets.OWFreqItemsets",
-    "Association Rules": "orangecontrib.associate.widgets.owassociationrules.OWAssociationRules",
+    "Frequent Itemsets": "orangecontrib.associate.widgets.owitemsets.OWItemsets",
+    "Association Rules": "orangecontrib.associate.widgets.owassociate.OWAssociationRules",
 }
 PROJ = {"Frequent Itemsets": "Orange3-Associate", "Association Rules": "Orange3-Associate"}
 LEARNERS = {"Linear Regression", "Random Forest", "Gradient Boosting", "Neural Network", "Logistic Regression"}

@@ -2,7 +2,7 @@
 <scheme version="2.0" title="Association rules (requires the Orange3-Associate add-on)" description="File: data/traffic_association_items.tab. Mirrors the Apriori analysis in part3_machine_learning/src/unsupervised.py (min support ~0.05, min confidence ~0.6).">
  <nodes>
   <node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="Binary items" position="(60, 160)" />
-  <node id="1" name="Association Rules" qualified_name="orangecontrib.associate.widgets.owassociationrules.OWAssociationRules" project_name="Orange3-Associate" version="" title="Association Rules" position="(320, 160)" />
+  <node id="1" name="Association Rules" qualified_name="orangecontrib.associate.widgets.owassociate.OWAssociationRules" project_name="Orange3-Associate" version="" title="Association Rules" position="(320, 160)" />
  </nodes>
  <links>
   <link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
