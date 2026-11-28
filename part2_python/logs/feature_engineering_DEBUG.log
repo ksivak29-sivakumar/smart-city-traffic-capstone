@@ -1,0 +1,17 @@
+2026-11-28 14:26:09 | INFO     | __main__ | Feature engineering - shape BEFORE: 40573 rows x 9 columns
+2026-11-28 14:26:09 | INFO     | __main__ | BEFORE columns: holiday, temp, rain_1h, snow_1h, clouds_all, weather_main, weather_description, date_time, traffic_volume
+2026-11-28 14:26:09 | INFO     | __main__ | BEFORE null cells: 40520
+2026-11-28 14:26:09 | DEBUG    | __main__ | Holiday dates found: 53; hours flagged is_holiday=1: 1203
+2026-11-28 14:26:09 | INFO     | __main__ | Step add_time_features done (now 22 columns); added: year, month, hour, day_of_week, is_weekend, hour_sin, hour_cos, dow_sin, dow_cos, month_sin, month_cos, is_rush_hour, is_holiday
+2026-11-28 14:26:09 | DEBUG    | __main__ | One-hot weather columns created: ['wx_Clear', 'wx_Clouds', 'wx_Drizzle', 'wx_Fog', 'wx_Haze', 'wx_Mist', 'wx_Rain', 'wx_Smoke', 'wx_Snow', 'wx_Squall', 'wx_Thunderstorm']
+2026-11-28 14:26:09 | INFO     | __main__ | Step add_weather_features done (now 38 columns); added: wx_Clear, wx_Clouds, wx_Drizzle, wx_Fog, wx_Haze, wx_Mist, wx_Rain, wx_Smoke, wx_Snow, wx_Squall, wx_Thunderstorm, weather_severity, is_precip, is_low_visibility, is_severe_weather, rain_log1p
+2026-11-28 14:26:09 | DEBUG    | __main__ | temp_c scaling parameters: mean=8.2315 std=13.0936
+2026-11-28 14:26:09 | DEBUG    | __main__ | clouds_all scaling parameters: min=0 max=100
+2026-11-28 14:26:09 | INFO     | __main__ | Step add_scaled_features done (now 41 columns); added: temp_c, temp_z, clouds_minmax
+2026-11-28 14:26:09 | DEBUG    | __main__ | Quartile thresholds for congestion_category: Q1=1249.0 Q2=3428.0 Q3=4952.0
+2026-11-28 14:26:09 | DEBUG    | __main__ | congestion_category counts: {'Low': 10146, 'High': 10144, 'Severe': 10142, 'Medium': 10141}
+2026-11-28 14:26:09 | INFO     | __main__ | Step add_congestion_target done (now 43 columns); added: congestion_category, is_congested
+2026-11-28 14:26:09 | INFO     | __main__ | Feature engineering - shape AFTER: 40573 rows x 43 columns
+2026-11-28 14:26:09 | INFO     | __main__ | AFTER: 34 new engineered columns; original columns kept: True
+2026-11-28 14:26:09 | INFO     | __main__ | AFTER null cells: 0
+2026-11-28 14:26:10 | INFO     | __main__ | Saved engineered features to traffic_features.csv

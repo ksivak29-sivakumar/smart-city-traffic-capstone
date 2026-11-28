@@ -1,33 +1,37 @@
-2026-11-28 12:03:01 | INFO     | __main__ | === Stage 1/3: data pipeline ===
-2026-11-28 12:03:01 | INFO     | pipeline | Loaded raw file Metro_Interstate_Traffic_Volume.csv: 48204 rows, 9 columns
-2026-11-28 12:03:01 | INFO     | pipeline | Schema validated: all 9 expected columns present
-2026-11-28 12:03:01 | WARNING  | pipeline | Standardised weather_description to lower case for 1730 rows (inconsistent capitalisation, e.g. 'Sky is Clear')
-2026-11-28 12:03:01 | INFO     | pipeline | Standardised weather_main whitespace/case: 0 rows changed; categories=['Clear', 'Clouds', 'Drizzle', 'Fog', 'Haze', 'Mist', 'Rain', 'Smoke', 'Snow', 'Squall', 'Thunderstorm']
-2026-11-28 12:03:01 | WARNING  | pipeline | Filled holiday with 'None' for 48143 rows (blank means no holiday)
-2026-11-28 12:03:01 | INFO     | pipeline | Parsed date_time for all 48204 rows (0 invalid)
-2026-11-28 12:03:01 | INFO     | pipeline | Date range 2012-10-02 09:00:00 -> 2018-09-30 23:00:00
-2026-11-28 12:03:01 | WARNING  | pipeline | Dropped 17 exact duplicate rows
-2026-11-28 12:03:01 | WARNING  | pipeline | Collapsed duplicate timestamps to one row per hour: dropped 7612 rows (13042 rows shared a timestamp; kept most adverse weather)
-2026-11-28 12:03:01 | WARNING  | pipeline | Imputed 10 rows in 'temp' with the median of the same calendar month (reason: temperature outside plausible (200.0, 330.0) K (e.g. 0 K sensor fault))
-2026-11-28 12:03:01 | WARNING  | pipeline | Imputed 1 rows in 'rain_1h' with the median of the same calendar month (reason: rain_1h outside 0-500 mm per hour)
-2026-11-28 12:03:01 | INFO     | pipeline | snow_1h: no invalid values found
-2026-11-28 12:03:01 | INFO     | pipeline | clouds_all: no invalid values found
-2026-11-28 12:03:01 | WARNING  | pipeline | Dropped 2 rows with traffic_volume <= 0 (counter outage; target values are not imputed)
-2026-11-28 12:03:01 | INFO     | pipeline | Pipeline complete: 48204 -> 40573 rows (7631 removed in total); cleaned file saved to data/processed/traffic_clean.csv
-2026-11-28 12:03:01 | INFO     | __main__ | === Stage 2/3: feature engineering ===
-2026-11-28 12:03:01 | INFO     | feature_engineering | Feature engineering - shape BEFORE: 40573 rows x 9 columns
-2026-11-28 12:03:01 | INFO     | feature_engineering | Step add_time_features done (now 22 columns)
-2026-11-28 12:03:01 | INFO     | feature_engineering | Step add_weather_features done (now 38 columns)
-2026-11-28 12:03:01 | INFO     | feature_engineering | Step add_scaled_features done (now 41 columns)
-2026-11-28 12:03:01 | INFO     | feature_engineering | Step add_congestion_target done (now 43 columns)
-2026-11-28 12:03:01 | INFO     | feature_engineering | Feature engineering - shape AFTER: 40573 rows x 43 columns
-2026-11-28 12:03:01 | INFO     | __main__ | Saved engineered features to data/processed/traffic_features.csv
-2026-11-28 12:03:01 | INFO     | __main__ | === Stage 3/3: visualisations ===
-2026-11-28 12:03:01 | INFO     | visualizations | Saved figure: figures/fig1_hourly_weekday_vs_weekend.png
-2026-11-28 12:03:01 | INFO     | visualizations | Saved figure: figures/fig2_heatmap_day_hour.png
-2026-11-28 12:03:02 | INFO     | visualizations | Saved figure: figures/fig3_traffic_by_weather.png
-2026-11-28 12:03:02 | INFO     | visualizations | Saved figure: figures/fig4_temperature_vs_traffic.png
-2026-11-28 12:03:02 | INFO     | visualizations | Saved figure: figures/fig5_traffic_distribution.png
-2026-11-28 12:03:02 | INFO     | visualizations | Saved figure: figures/fig6_congestion_patterns.png
-2026-11-28 12:03:02 | INFO     | visualizations | Saved 6 figures and interpretations to figures
-2026-11-28 12:03:02 | INFO     | __main__ | All stages finished successfully
+2026-11-28 14:26:10 | INFO     | __main__ | === Stage 1/3: data pipeline ===
+2026-11-28 14:26:10 | INFO     | pipeline | Loaded raw file Metro_Interstate_Traffic_Volume.csv: 48204 rows, 9 columns
+2026-11-28 14:26:10 | INFO     | pipeline | Schema validated: all 9 expected columns present
+2026-11-28 14:26:10 | WARNING  | pipeline | Standardised weather_description to lower case for 1730 rows (inconsistent capitalisation, e.g. 'Sky is Clear')
+2026-11-28 14:26:10 | INFO     | pipeline | Standardised weather_main whitespace/case: 0 rows changed; categories=['Clear', 'Clouds', 'Drizzle', 'Fog', 'Haze', 'Mist', 'Rain', 'Smoke', 'Snow', 'Squall', 'Thunderstorm']
+2026-11-28 14:26:10 | WARNING  | pipeline | Filled holiday with 'None' for 48143 rows (blank means no holiday)
+2026-11-28 14:26:10 | INFO     | pipeline | Parsed date_time for all 48204 rows (0 invalid)
+2026-11-28 14:26:10 | INFO     | pipeline | Date range 2012-10-02 09:00:00 -> 2018-09-30 23:00:00
+2026-11-28 14:26:10 | WARNING  | pipeline | Dropped 17 exact duplicate rows
+2026-11-28 14:26:10 | WARNING  | pipeline | Collapsed duplicate timestamps to one row per hour: dropped 7612 rows (13042 rows shared a timestamp; kept most adverse weather)
+2026-11-28 14:26:10 | WARNING  | pipeline | Imputed 10 rows in 'temp' with the median of the same calendar month (reason: temperature outside plausible (200.0, 330.0) K (e.g. 0 K sensor fault))
+2026-11-28 14:26:10 | WARNING  | pipeline | Imputed 1 rows in 'rain_1h' with the median of the same calendar month (reason: rain_1h outside 0-500 mm per hour)
+2026-11-28 14:26:10 | INFO     | pipeline | snow_1h: no invalid values found
+2026-11-28 14:26:10 | INFO     | pipeline | clouds_all: no invalid values found
+2026-11-28 14:26:10 | WARNING  | pipeline | Dropped 2 rows with traffic_volume <= 0 (counter outage; target values are not imputed)
+2026-11-28 14:26:10 | INFO     | pipeline | Pipeline complete: 48204 -> 40573 rows (7631 removed in total); cleaned file saved to data/processed/traffic_clean.csv
+2026-11-28 14:26:10 | INFO     | __main__ | === Stage 2/3: feature engineering ===
+2026-11-28 14:26:10 | INFO     | feature_engineering | Feature engineering - shape BEFORE: 40573 rows x 9 columns
+2026-11-28 14:26:10 | INFO     | feature_engineering | BEFORE columns: holiday, temp, rain_1h, snow_1h, clouds_all, weather_main, weather_description, date_time, traffic_volume
+2026-11-28 14:26:10 | INFO     | feature_engineering | BEFORE null cells: 0
+2026-11-28 14:26:10 | INFO     | feature_engineering | Step add_time_features done (now 22 columns); added: year, month, hour, day_of_week, is_weekend, hour_sin, hour_cos, dow_sin, dow_cos, month_sin, month_cos, is_rush_hour, is_holiday
+2026-11-28 14:26:10 | INFO     | feature_engineering | Step add_weather_features done (now 38 columns); added: wx_Clear, wx_Clouds, wx_Drizzle, wx_Fog, wx_Haze, wx_Mist, wx_Rain, wx_Smoke, wx_Snow, wx_Squall, wx_Thunderstorm, weather_severity, is_precip, is_low_visibility, is_severe_weather, rain_log1p
+2026-11-28 14:26:10 | INFO     | feature_engineering | Step add_scaled_features done (now 41 columns); added: temp_c, temp_z, clouds_minmax
+2026-11-28 14:26:10 | INFO     | feature_engineering | Step add_congestion_target done (now 43 columns); added: congestion_category, is_congested
+2026-11-28 14:26:10 | INFO     | feature_engineering | Feature engineering - shape AFTER: 40573 rows x 43 columns
+2026-11-28 14:26:10 | INFO     | feature_engineering | AFTER: 34 new engineered columns; original columns kept: True
+2026-11-28 14:26:10 | INFO     | feature_engineering | AFTER null cells: 0
+2026-11-28 14:26:11 | INFO     | __main__ | Saved engineered features to data/processed/traffic_features.csv
+2026-11-28 14:26:11 | INFO     | __main__ | === Stage 3/3: visualisations ===
+2026-11-28 14:26:11 | INFO     | visualizations | Saved figure: figures/fig1_hourly_weekday_vs_weekend.png
+2026-11-28 14:26:11 | INFO     | visualizations | Saved figure: figures/fig2_heatmap_day_hour.png
+2026-11-28 14:26:11 | INFO     | visualizations | Saved figure: figures/fig3_traffic_by_weather.png
+2026-11-28 14:26:12 | INFO     | visualizations | Saved figure: figures/fig4_temperature_vs_traffic.png
+2026-11-28 14:26:12 | INFO     | visualizations | Saved figure: figures/fig5_traffic_distribution.png
+2026-11-28 14:26:12 | INFO     | visualizations | Saved figure: figures/fig6_congestion_patterns.png
+2026-11-28 14:26:12 | INFO     | visualizations | Saved 6 figures and interpretations to figures
+2026-11-28 14:26:12 | INFO     | __main__ | All stages finished successfully

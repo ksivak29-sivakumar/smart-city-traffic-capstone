@@ -79,13 +79,19 @@ def add_congestion_target(df: pd.DataFrame) -> pd.DataFrame:
 
 def engineer_features(df: pd.DataFrame) -> pd.DataFrame:
     logger.info("Feature engineering - shape BEFORE: %d rows x %d columns", *df.shape)
+    logger.info("BEFORE columns: %s", ", ".join(df.columns))
+    logger.info("BEFORE null cells: %d", int(df.isna().sum().sum()))
     df = df.copy()
     df["date_time"] = pd.to_datetime(df["date_time"])
     df["holiday"] = df["holiday"].fillna("None")   # pandas reads the string "None" back from CSV as NaN
+    original = set(df.columns)
     for step in (add_time_features, add_weather_features, add_scaled_features, add_congestion_target):
+        before_cols = set(df.columns)
         df = step(df)
-        logger.info("Step %s done (now %d columns)", step.__name__, df.shape[1])
+        logger.info("Step %s done (now %d columns); added: %s", step.__name__, df.shape[1], ", ".join(c for c in df.columns if c not in before_cols))
     logger.info("Feature engineering - shape AFTER: %d rows x %d columns", *df.shape)
+    logger.info("AFTER: %d new engineered columns; original columns kept: %s", df.shape[1] - len(original), original <= set(df.columns))
+    logger.info("AFTER null cells: %d", int(df.isna().sum().sum()))
     return df
 
 

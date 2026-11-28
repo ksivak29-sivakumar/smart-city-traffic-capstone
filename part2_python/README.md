@@ -36,3 +36,7 @@ python -m mini_app.traffic_cli weather --condition Fog
 * Files: `pipeline.log` (pipelines; overwritten by `run_all.py`), `mini_app/app.log` (CLI; appended).
 * Levels: **DEBUG** fine-grained values (monthly imputation medians, quartile thresholds, scaling parameters) shown only with `--debug`; **INFO** milestones (rows/columns loaded, schema validated, step done, shape before/after feature engineering, figure saved with path, CLI command and arguments); **WARNING** recoverable data changes (rows dropped or imputed, with count and reason); **ERROR** the pipeline cannot continue (with traceback, then a non-zero exit) or a CLI input error (one line, exit code 2).
 * `print()` is only used for answers shown to the CLI user.
+
+## Feature-engineering log (before / after)
+`logs/feature_engineering_INFO.log` (normal run) and `logs/feature_engineering_DEBUG.log` (`--debug`) show the shape, columns and null count BEFORE, the columns added by each step, and the shape and null count AFTER (9 -> 43 columns).
+The 40,520 "null cells" before are the holiday column: the text "None" is read back from CSV as missing and is refilled as "None" at the start of the stage. The same lines appear in `pipeline.log`. Regenerate: `python feature_engineering.py --log-file logs/feature_engineering_INFO.log`.
