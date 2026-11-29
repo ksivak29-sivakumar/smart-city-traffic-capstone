@@ -1,3 +1,8 @@
+"""Builds the Orange Data Mining inputs (.tab files with Orange's 3-row header) and the workflow files (.ows).
+
+Run from the repo root:  python part3_machine_learning/orange/build_orange_files.py
+Orange itself is NOT needed to run this script.
+"""
 import sys
 from pathlib import Path
 import pandas as pd

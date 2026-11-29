@@ -1,0 +1,13 @@
+artifact_uri: artifacts
+end_time: 1795963484258
+entry_point_name: ''
+experiment_id: '4'
+lifecycle_stage: active
+run_id: 079fda6f3dd1480688620821fa292501
+run_name: mlp_v4-int8_weights
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795963484257
+status: FINISHED
+user_id: capstone

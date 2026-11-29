@@ -1,0 +1,5 @@
+variant,mode,mae,r2,max_abs_change_vs_float,param_bytes,latency_ms_per_6533_rows,size_vs_float
+float64 (original),float,269.9139,0.9532,0.0,31364,2.1723,1.0
+float16 weights,fp16,269.8678,0.9532,1.5677,8132,2.0983,0.259
+INT8 weights,int8_weights,270.9457,0.9531,287.277,4648,2.1596,0.148
+INT8 weights + activations,int8_full,271.9246,0.953,923.4161,4648,18.8203,0.148

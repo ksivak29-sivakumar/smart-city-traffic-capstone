@@ -1,0 +1,13 @@
+artifact_uri: artifacts
+end_time: 1795963451894
+entry_point_name: ''
+experiment_id: '1'
+lifecycle_stage: active
+run_id: 43aa35db490a44f1a8df345eab0d68d2
+run_name: linear_regression-v1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795963451845
+status: FINISHED
+user_id: capstone

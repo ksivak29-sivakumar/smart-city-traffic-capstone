@@ -72,11 +72,23 @@ MLP (64-32 ReLU, early stopping, standardised inputs): MAE 270, R2 0.953 (train 
 
 Both models agree that **hour of day dominates (about 20 times the weather groups)**; weekday type is second. The neural net assigns more weight to weather than gradient boosting does (e.g. rain/snow 66 vs 12), which is consistent with it over-reacting to weather inputs rather than evidence that weather matters more. Figures: `figures/explainability_shapley.png` (global importance, hour-of-day dependence, a local explanation) and `explainability_weekend_nights.png`. Additivity (base + sum of contributions = prediction) holds to 1e-12.
 
-## 5. Task 4 - Advanced technique: experiment tracking (MLflow)
-* **Why:** it links directly to the MLOps task and makes every model comparison reproducible.
-* **How:** `src/tracking.py` wraps `start_run / log_params / log_metrics / log_artifact`; each of 7 training runs in 3 experiments records algorithm, hyper-parameters, training rows, a hash of the training matrix, test metrics and the saved model reference. `src/mlflow_summary.py` collates them into `results/experiment_runs.csv` and `results/model_versions.md`.
-* **Value:** reproducibility, side-by-side comparison, and an audit trail for the registry (v1-v4) used by the API.
-* **Limitations:** in this build MLflow itself was unavailable, so the file-store fallback was used and not validated in the MLflow UI; there is no remote tracking server, no automatic model-registry stages, and tracking is only as good as what is logged (no data snapshots, only a hash).
+## 5. Task 4 - Advanced AI technique: INT8 model quantisation (plus experiment tracking)
+**Why.** A demand model that must run at the roadside or in a city dashboard benefits from being small and cheap to run (the sustainability angle of Task 7). Post-training quantisation is the advanced technique that tests this directly: how much accuracy is lost when the 64-32 neural network's weights are stored as 8-bit integers?
+
+**How** (`src/quantisation.py`, tests in `tests/test_quantisation.py`). Weights are quantised symmetrically to int8 with one scale per output neuron; biases stay float32. Four variants are scored on the 2018 test year, and every variant is logged as a tracked run in the experiment `advanced-technique-quantisation`:
+
+| Variant | Test MAE (veh/h) | R2 | Stored size | Largest single-hour change |
+|---|---|---|---|---|
+| float64 (original) | 269.9 | 0.9532 | 30.6 KiB (100%) | - |
+| float16 weights | 269.9 | 0.9532 | 7.9 KiB (26%) | 1.6 |
+| INT8 weights | 270.9 | 0.9531 | 4.5 KiB (15%) | 287 |
+| INT8 weights + INT8 activations (integer matmul, per-row scale) | 271.9 | 0.9530 | 4.5 KiB (15%) | 923 |
+
+**Value.** INT8 keeps 99.3-99.6% of the accuracy (MAE +1.0 to +2.0 vehicles/h) at 15% of the storage, and the quantised model is saved and registered as `v4-int8`. A first attempt that used one activation scale for the whole batch lost far more accuracy (MAE 360), so per-row scaling matters; this is the kind of failure quantisation is known for.
+
+**Limitations.** (1) Average error is barely affected, but a few individual hours move by hundreds of vehicles, so an INT8 model would need its own monitoring. (2) The network has only about 3,900 parameters, so the absolute saving (about 26 KiB) is trivial; the benefit would matter for much larger models. (3) The integer arithmetic is simulated in NumPy; the 8x slower latency in the results file reflects NumPy's int32 matrix multiply, not what real integer hardware would do, so no speed claim is made. (4) Gradient boosting, the best model (MAE 220), cannot be quantised this way and stays the deployed model; the INT8 network is a registered alternative.
+
+**Experiment tracking (MLflow-style).** `src/tracking.py` wraps `start_run / log_params / log_metrics / log_artifact`. In this build the real MLflow package was unavailable, so the file store (same on-disk layout as MLflow) was used and has not been opened in the MLflow UI; 11 runs in 4 experiments are collated into `results/experiment_runs.csv` and `results/model_versions.md`. With `mlflow` installed, the same code uses it automatically.
 
 ## 6. Task 5 - Travel-timing recommendation system
 `src/recommender.py` blends the historical hourly profile for the day type (and weather, if at least 200 hours exist) with the gradient-boosting prediction for a representative date, ranks sliding windows and adds a risk note in fog/mist/haze/snow/thunderstorm. Examples (full list in `results/recommendation_examples.md`):

@@ -1,0 +1,13 @@
+artifact_uri: artifacts
+end_time: 1795963484164
+entry_point_name: ''
+experiment_id: '4'
+lifecycle_stage: active
+run_id: e0fe46905c9b4af0aae2a8b3d1396c2b
+run_name: mlp_v4-float
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795963484164
+status: FINISHED
+user_id: capstone

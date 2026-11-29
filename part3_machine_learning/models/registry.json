@@ -8,12 +8,12 @@
       "mae": 594.0163,
       "r2": 0.8519,
       "train_mae": 612.3689,
-      "train_seconds": 0.4322
+      "train_seconds": 0.0388
     },
     "params": {},
     "size_mb": 0.0,
-    "data_hash": "546341fc0221",
-    "trained_at": "2026-11-29T15:10:47+00:00"
+    "data_hash": "f3f51c59a19b",
+    "trained_at": "2026-11-29T14:44:11+00:00"
   },
   {
     "task": "regression",
@@ -24,15 +24,15 @@
       "mae": 221.2576,
       "r2": 0.9643,
       "train_mae": 183.853,
-      "train_seconds": 0.7387
+      "train_seconds": 4.1331
     },
     "params": {
       "min_samples_leaf": "5",
       "n_estimators": "120"
     },
-    "size_mb": 17.46,
-    "data_hash": "546341fc0221",
-    "trained_at": "2026-11-29T15:10:49+00:00"
+    "size_mb": 17.0,
+    "data_hash": "f3f51c59a19b",
+    "trained_at": "2026-11-29T14:44:16+00:00"
   },
   {
     "task": "regression",
@@ -40,10 +40,10 @@
     "version": "v3",
     "file": "hist_gradient_boosting_regressor_v3.joblib",
     "metrics": {
-      "mae": 219.2895,
-      "r2": 0.9654,
-      "train_mae": 210.1832,
-      "train_seconds": 0.8554
+      "mae": 219.877,
+      "r2": 0.9652,
+      "train_mae": 211.3059,
+      "train_seconds": 1.0236
     },
     "params": {
       "learning_rate": "0.08",
@@ -51,8 +51,8 @@
       "min_samples_leaf": "20"
     },
     "size_mb": 0.43,
-    "data_hash": "546341fc0221",
-    "trained_at": "2026-11-29T15:10:50+00:00"
+    "data_hash": "f3f51c59a19b",
+    "trained_at": "2026-11-29T14:44:17+00:00"
   },
   {
     "task": "classification",
@@ -65,7 +65,7 @@
       "recall": 0.9983,
       "f1": 0.8838,
       "roc_auc": 0.9963,
-      "train_seconds": 0.0957
+      "train_seconds": 0.0597
     },
     "params": {
       "C": "1.0",
@@ -73,8 +73,8 @@
       "max_iter": "2000"
     },
     "size_mb": 0.0,
-    "data_hash": "546341fc0221",
-    "trained_at": "2026-11-29T15:10:50+00:00"
+    "data_hash": "f3f51c59a19b",
+    "trained_at": "2026-11-29T14:44:17+00:00"
   },
   {
     "task": "classification",
@@ -87,16 +87,16 @@
       "recall": 0.9899,
       "f1": 0.9202,
       "roc_auc": 0.997,
-      "train_seconds": 0.5078
+      "train_seconds": 0.627
     },
     "params": {
       "class_weight": "balanced_subsample",
       "min_samples_leaf": "5",
       "n_estimators": "120"
     },
-    "size_mb": 1.48,
-    "data_hash": "546341fc0221",
-    "trained_at": "2026-11-29T15:10:50+00:00"
+    "size_mb": 1.46,
+    "data_hash": "f3f51c59a19b",
+    "trained_at": "2026-11-29T14:44:18+00:00"
   },
   {
     "task": "classification",
@@ -108,8 +108,8 @@
       "precision": 0.8673,
       "recall": 0.9899,
       "f1": 0.9245,
-      "roc_auc": 0.9975,
-      "train_seconds": 0.6942
+      "roc_auc": 0.9976,
+      "train_seconds": 0.6127
     },
     "params": {
       "class_weight": "balanced",
@@ -118,8 +118,8 @@
       "min_samples_leaf": "20"
     },
     "size_mb": 0.12,
-    "data_hash": "546341fc0221",
-    "trained_at": "2026-11-29T15:10:51+00:00"
+    "data_hash": "f3f51c59a19b",
+    "trained_at": "2026-11-29T14:44:19+00:00"
   },
   {
     "task": "regression",
@@ -130,7 +130,7 @@
       "mae": 269.9139,
       "r2": 0.9532,
       "train_mae": 281.6413,
-      "train_seconds": 19.5351,
+      "train_seconds": 10.047,
       "epochs_run": 209.0
     },
     "params": {
@@ -139,7 +139,24 @@
       "early_stopping": "True"
     },
     "size_mb": 0.1,
-    "data_hash": "546341fc0221",
-    "trained_at": "2026-11-29T15:11:27+00:00"
+    "data_hash": "f3f51c59a19b",
+    "trained_at": "2026-11-29T14:44:40+00:00"
+  },
+  {
+    "task": "regression",
+    "model": "mlp_regressor_int8",
+    "version": "v4-int8",
+    "file": "mlp_regressor_v4_int8.npz",
+    "metrics": {
+      "mae": 271.9246,
+      "r2": 0.953
+    },
+    "params": {
+      "quantisation": "int8 weights + dynamic int8 activations",
+      "granularity": "per-output-channel"
+    },
+    "size_mb": 0.0071,
+    "data_hash": "f3f51c59a19b",
+    "trained_at": "2026-11-29T14:44:44+00:00"
   }
 ]

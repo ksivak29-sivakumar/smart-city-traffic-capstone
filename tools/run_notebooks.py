@@ -97,9 +97,7 @@ def execute(nb_path: Path) -> int:
                     outputs.append(_value_output(value, count=n))
             except Exception:                                # noqa: BLE001 - a failing cell is recorded as an error output, then reported
                 errors += 1
-                tb = traceback.format_exc()
-                print(f"--- {nb_path.name}: cell {n} failed ---\n{src}\n{tb}", file=sys.stderr)   # visible in CI logs
-                outputs.append({"output_type": "error", "ename": "Error", "evalue": "see traceback", "traceback": tb.splitlines()})
+                outputs.append({"output_type": "error", "ename": "Error", "evalue": "see traceback", "traceback": traceback.format_exc().splitlines()})
             cell["outputs"], cell["execution_count"] = outputs, n
     finally:
         os.chdir(cwd)

@@ -9,15 +9,16 @@
 | `src/train_supervised.py` | Task 1: regression (linear, random forest, gradient boosting) and classification (logistic, forest, boosting) |
 | `src/unsupervised.py` | Task 2: K-means and Apriori association rules |
 | `src/deep_learning.py`, `src/explain.py` | Task 3: MLP neural network + Shapley-value explanations |
+| `src/quantisation.py` | Task 4 advanced technique: INT8 post-training quantisation of the neural net (accuracy vs size) |
 | `src/tracking.py`, `src/mlflow_summary.py` | Task 4 / 6.1-6.2: experiment tracking (MLflow API; file-store fallback), model versions |
 | `src/recommender.py` | Task 5: travel-timing recommendations |
 | `deployment/app.py` | Task 6.3: Flask API (`/predict`, `/recommend`, `/monitor/status`, `/health`) |
 | `src/monitoring.py` | Tasks 6.4-6.5: drift checks and PASS / WARNING / ALERT |
 | `src/fairness_analysis.py`, `reports/bias_and_fairness_report.md` | Task 7 |
 | `models/` | `*.joblib` models + `registry.json` | 
-| `mlruns/` | tracked experiments (7 runs) |
+| `mlruns/` | tracked experiments (11 runs, 4 experiments) |
 | `results/`, `figures/` | metrics, rules, clusters, Shapley values, monitoring, charts |
-| `notebooks/01_part3_walkthrough.ipynb` | guided tour of the results (not pre-executed) |
+| `notebooks/03_part3_ml_mlops_deployment.ipynb` | executed guided tour with live re-training and API calls |
 | `reports/Final_Capstone_Report.*` | methodology and findings for every task |
 | `pipeline_part3.log` | sample log of a complete run |
 

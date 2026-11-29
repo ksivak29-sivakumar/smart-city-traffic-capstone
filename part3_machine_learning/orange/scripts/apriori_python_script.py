@@ -1,3 +1,4 @@
+# Paste into Orange's core "Python Script" widget (no add-on needed). Input: File -> traffic_association_items.tab. Output: rules table.
 # Pure NumPy/itertools Apriori. An item is "column == 1". Thresholds below mirror the Python part of the project.
 from itertools import combinations
 import numpy as np

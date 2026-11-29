@@ -7,7 +7,6 @@
 """
 import json
 import logging
-import os
 import time
 import uuid
 from contextlib import contextmanager
@@ -65,7 +64,6 @@ class Tracker:
         self.dir.mkdir(parents=True, exist_ok=True)
         self.backend = "mlflow" if HAVE_MLFLOW else "file"
         if HAVE_MLFLOW:
-            os.environ.setdefault("MLFLOW_ALLOW_FILE_STORE", "true")   # MLflow >= 3.x refuses ./mlruns file stores without this opt-in
             mlflow.set_tracking_uri(self.dir.resolve().as_uri())
         logger.info("Experiment tracking backend: %s (%s)", self.backend, self.dir.name)
 

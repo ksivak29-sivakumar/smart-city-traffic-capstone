@@ -50,14 +50,6 @@ def create_app(history: pd.DataFrame | None = None) -> Flask:
     logger.info("API ready: regression=%s %s, classification=%s %s", chosen["regression"]["model"], chosen["regression"]["version"],
                 chosen["classification"]["model"], chosen["classification"]["version"])
 
-    @app.get("/")
-    def index():
-        return jsonify(service="Smart City Traffic API",
-                       endpoints={"GET /health": "liveness + loaded model versions",
-                                  "POST /predict": "JSON {date_time, weather_main, temp_c, rain_1h, snow_1h, clouds_all, [is_holiday]}",
-                                  "POST /recommend": "JSON {day_type, [weather], [window], [earliest], [latest]}",
-                                  "GET /monitor/status": "PASS / WARNING / ALERT monitoring summary"})
-
     @app.get("/health")
     def health():
         return jsonify(status="ok", models={k: f"{v['model']} {v['version']}" for k, v in chosen.items()})

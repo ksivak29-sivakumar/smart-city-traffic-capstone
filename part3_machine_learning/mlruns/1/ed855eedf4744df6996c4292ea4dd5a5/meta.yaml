@@ -1,0 +1,13 @@
+artifact_uri: artifacts
+end_time: 1795963457878
+entry_point_name: ''
+experiment_id: '1'
+lifecycle_stage: active
+run_id: ed855eedf4744df6996c4292ea4dd5a5
+run_name: hist_gradient_boosting_regressor-v3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795963456682
+status: FINISHED
+user_id: capstone

@@ -1,0 +1,13 @@
+artifact_uri: artifacts
+end_time: 1795963457951
+entry_point_name: ''
+experiment_id: '2'
+lifecycle_stage: active
+run_id: b10405f6b9f448fc9d5472eb0bfc024f
+run_name: logistic_regression-v1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795963457879
+status: FINISHED
+user_id: capstone

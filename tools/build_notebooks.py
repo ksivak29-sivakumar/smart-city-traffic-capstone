@@ -1,3 +1,4 @@
+"""Writes the three project notebooks (unexecuted). Run tools/run_notebooks.py afterwards to execute them and store the outputs."""
 import json
 from pathlib import Path
 
@@ -63,7 +64,7 @@ ax.set_ylabel('vehicles / hour')"""),
  md("## Task 4 - Power BI\nThe Power Query script, DAX measures, build guide and the `.pbip` project are in `powerbi/`. The numbers every visual should show:"),
  code("""print(json.dumps(json.load(open(P1 / 'powerbi' / 'powerbi_verified_answers.json')), indent=1)[:2500])"""),
  code("""from IPython.display import Image
-Image(filename=str(P1 / 'powerbi' / 'Traffic_Intelligence_dashboard_preview.png'))"""),
+Image(filename=str(P1 / 'powerbi' / 'dashboard_preview.png'))"""),
 ]
 write(ROOT / "part1_data_analytics/notebooks/01_part1_sql_stats_probability.ipynb", p1)
 
@@ -149,6 +150,9 @@ pd.read_csv(R / 'association_rules_top.csv')[['plain_language']].head(8)"""),
  md("## 3. Neural network and explainability (grouped Shapley values)"),
  code("""display(pd.read_csv(R / 'shapley_global_importance.csv').rename(columns={'Unnamed: 0': 'feature group'}))
 display(Image(filename=str(F / 'explainability_shapley.png')))"""),
+ md("## 3b. Advanced technique - INT8 quantisation of the neural network"),
+ code("""display(pd.read_csv(R / 'quantisation_results.csv').drop(columns=['mode']).round(3))
+Image(filename=str(F / 'quantisation_tradeoff.png'))"""),
  md("## 4. Recommender"),
  code("""Markdown((R / 'recommendation_examples.md').read_text())"""),
  md("## 5. MLOps - experiment tracking and model registry"),

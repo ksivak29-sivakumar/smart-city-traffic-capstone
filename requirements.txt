@@ -9,3 +9,5 @@ flask>=3.0
 shap>=0.45
 mlflow>=2.12
 fastapi>=0.110
+api>=0.10
+flask-cors>=4.0
