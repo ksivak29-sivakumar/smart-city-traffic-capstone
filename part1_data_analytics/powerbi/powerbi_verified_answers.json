@@ -65,7 +65,7 @@
       "difference_n_ge_100": 914.7000000000003
     },
     "visual_D": {
-      "pearson_r": 0.1322913150731313,
+      "pearson_r": 0.13229131507313138,
       "best_5C_band_n_ge_100": "(30, 35]",
       "best_band_avg": 4781.0,
       "bands_with_fewer_than_100_rows": [
