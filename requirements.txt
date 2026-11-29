@@ -5,9 +5,9 @@ matplotlib>=3.8
 scikit-learn>=1.4
 joblib>=1.3
 flask>=3.0
-# Optional (used automatically when installed; pure-Python fallbacks otherwise)
-shap>=0.45
+# MLOps: experiment tracking + model registry (src/tracking.py falls back to a built-in file store if absent)
 mlflow>=2.12
+# Optional extras, not imported by the current code (pure-Python fallbacks are used instead)
+shap>=0.45
 fastapi>=0.110
-api>=0.10
 flask-cors>=4.0
