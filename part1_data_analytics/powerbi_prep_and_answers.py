@@ -83,7 +83,7 @@ def main() -> None:
     ax = fig.add_subplot(gs[2, 2:4]); ax.scatter(valid.temp_c, valid.traffic_volume, s=2, alpha=.15, color="#c55a11"); ax.set_title("D. Temperature vs traffic"); ax.set_xlabel("Temp (C)"); ax.set_ylabel("Vehicles/h")
     ax = fig.add_subplot(gs[2, 4:]); ax.axis("off"); ax.text(0, 0.95, "Slicers (page-level)", fontweight="bold")
     ax.text(0, 0.6, "[ Hour range: 0 ---o======o--- 23 ]\n\n[ Weather condition:  v ]\n\n[ Traffic category: Low | Medium | High ]", fontsize=10, va="top")
-    fig.savefig(PBI / "dashboard_preview.png", dpi=110, bbox_inches="tight"); plt.close(fig)
+    fig.savefig(PBI / "Traffic_Intelligence_dashboard_preview.png", dpi=110, bbox_inches="tight"); plt.close(fig)
     logger.info("Saved dashboard_preview.png")
 
 

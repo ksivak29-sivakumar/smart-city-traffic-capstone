@@ -1,4 +1,3 @@
-"""Writes the three project notebooks (unexecuted). Run tools/run_notebooks.py afterwards to execute them and store the outputs."""
 import json
 from pathlib import Path
 
