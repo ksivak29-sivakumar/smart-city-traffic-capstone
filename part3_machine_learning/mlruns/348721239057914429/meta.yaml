@@ -1,0 +1,9 @@
+artifact_location: file:///C:/Users/ksiva/Downloads/Capstone-SIVAKUMAR-KRISHNAN/smart-city-traffic-capstone/part3_machine_learning/mlruns/348721239057914429
+creation_time: 1795965050093
+effective_trace_archival_retention: null
+experiment_id: '348721239057914429'
+last_update_time: 1795965050093
+lifecycle_stage: active
+name: high-risk-proxy-classification
+trace_location: null
+workspace: default

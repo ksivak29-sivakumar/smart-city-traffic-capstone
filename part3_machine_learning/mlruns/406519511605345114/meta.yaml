@@ -1,0 +1,9 @@
+artifact_location: file:///C:/Users/ksiva/Downloads/Capstone-SIVAKUMAR-KRISHNAN/smart-city-traffic-capstone/part3_machine_learning/mlruns/406519511605345114
+creation_time: 1795965047116
+effective_trace_archival_retention: null
+experiment_id: '406519511605345114'
+last_update_time: 1795965047116
+lifecycle_stage: active
+name: traffic-volume-regression
+trace_location: null
+workspace: default

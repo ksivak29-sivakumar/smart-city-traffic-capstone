@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ksiva/Downloads/Capstone-SIVAKUMAR-KRISHNAN/smart-city-traffic-capstone/part3_machine_learning/mlruns/348721239057914429/c312551a25f948b9bba1274e507656c8/artifacts
+end_time: 1795965051621
+entry_point_name: ''
+experiment_id: '348721239057914429'
+lifecycle_stage: active
+run_id: c312551a25f948b9bba1274e507656c8
+run_name: hist_gradient_boosting_classifier-v3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795965050894
+status: 3
+tags: []
+user_id: ksiva

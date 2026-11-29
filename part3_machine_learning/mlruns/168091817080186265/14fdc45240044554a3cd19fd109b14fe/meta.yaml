@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ksiva/Downloads/Capstone-SIVAKUMAR-KRISHNAN/smart-city-traffic-capstone/part3_machine_learning/mlruns/168091817080186265/14fdc45240044554a3cd19fd109b14fe/artifacts
+end_time: 1795965087431
+entry_point_name: ''
+experiment_id: '168091817080186265'
+lifecycle_stage: active
+run_id: 14fdc45240044554a3cd19fd109b14fe
+run_name: mlp_64_32-v4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795965068182
+status: 3
+tags: []
+user_id: ksiva
