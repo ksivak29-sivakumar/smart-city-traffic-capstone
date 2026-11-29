@@ -30,9 +30,9 @@ from IPython.display import display, Markdown
 pd.set_option('display.width', 200); pd.set_option('display.max_columns', 30)
 P1 = Path('..').resolve()
 sys.path.insert(0, str(P1))
-from run_sql_analysis import split_statements
+from run_sql_analysis import split_statements, connect
 import stats_probability as sp
-con = sqlite3.connect(P1 / 'database' / 'traffic.sqlite')
+con = connect(P1 / 'database' / 'traffic.sqlite')   # registers SQRT (missing in some SQLite builds, e.g. Anaconda)
 raw = pd.read_csv(P1.parent / 'data' / 'raw' / 'Metro_Interstate_Traffic_Volume.csv', parse_dates=['date_time'])
 print('SQLite tables:', [r[0] for r in con.execute("select name from sqlite_master where type='table'")])
 print('CSV rows x cols:', raw.shape, '| SQLite rows:', con.execute('select count(*) from traffic').fetchone()[0])"""),
