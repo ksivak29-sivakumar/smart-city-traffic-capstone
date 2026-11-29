@@ -16,8 +16,21 @@ from .common import MLRUNS_DIR, MODELS_DIR, RESULTS_DIR
 logger = logging.getLogger(__name__)
 
 
+def _experiments() -> dict:
+    """{name: id}. The fallback tracker writes experiments.json; real MLflow only writes mlruns/<id>/meta.yaml, so read names from there."""
+    index = MLRUNS_DIR / "experiments.json"
+    if index.exists():
+        return json.loads(index.read_text())
+    exps = {}
+    for meta in sorted(MLRUNS_DIR.glob("*/meta.yaml")):
+        name = next((ln.split(":", 1)[1].strip() for ln in meta.read_text().splitlines() if ln.startswith("name:")), None)
+        if name and meta.parent.name != ".trash":
+            exps[name] = meta.parent.name
+    return exps
+
+
 def read_file_store() -> pd.DataFrame:
-    exps = json.loads((MLRUNS_DIR / "experiments.json").read_text())
+    exps = _experiments()
     rows = []
     for name, exp_id in exps.items():
         for run_dir in sorted((MLRUNS_DIR / exp_id).iterdir()):
